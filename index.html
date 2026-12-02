@@ -976,6 +976,164 @@
         .styled-table tr:last-child td { border-bottom: none; }
 
         /* ===========================================
+           2-PAGE PER TOPIC TYPOGRAPHY & APPLICATIONS GRID
+           =========================================== */
+        .topic-p1-stack {
+            justify-content: center;
+            gap: 24px;
+        }
+
+        .topic-p1-stack .card,
+        .topic-p1-stack .card-cobalt,
+        .topic-p1-stack .card-white {
+            padding: 28px 32px;
+            border-radius: 18px;
+        }
+
+        .topic-p1-stack .card-label {
+            font-size: 14.5px;
+            margin-bottom: 14px;
+        }
+
+        .topic-p1-stack .body-text {
+            font-size: 23px;
+            line-height: 1.56;
+        }
+
+        .topic-p1-stack .bullet-list {
+            gap: 15px;
+        }
+
+        .topic-p1-stack .bullet-list li {
+            font-size: 23.5px;
+            line-height: 1.52;
+            padding-left: 26px;
+        }
+
+        .topic-p1-stack .bullet-list li::before {
+            top: 12px;
+            width: 9px;
+            height: 9px;
+        }
+
+        .topic-p1-stack .eq-chip {
+            font-size: 23px;
+            padding: 11px 20px;
+        }
+
+        .topic-p1-stack .matrix-equation {
+            font-size: 22px;
+            gap: 16px;
+        }
+
+        .topic-p1-stack .matrix {
+            font-size: 21px;
+            padding: 10px 18px;
+            gap: 8px 18px;
+        }
+
+        .topic-p1-stack .styled-table {
+            font-size: 19.5px;
+        }
+
+        .topic-p1-stack .styled-table th {
+            font-size: 14px;
+            padding: 11px 14px;
+        }
+
+        .topic-p1-stack .styled-table td {
+            padding: 14px 14px;
+        }
+
+        .page2-layout {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+            flex: 1;
+            min-height: 0;
+        }
+
+        .page2-top {
+            display: grid;
+            grid-template-columns: 0.96fr 1.04fr;
+            gap: 28px;
+            flex: 1;
+            min-height: 0;
+            align-items: stretch;
+        }
+
+        .page2-top .col-stack {
+            justify-content: center;
+            gap: 16px;
+        }
+
+        .page2-top .viz-card {
+            min-height: 0;
+            padding: 14px 18px 10px;
+        }
+
+        .page2-top .viz-card .viz-svg {
+            max-height: 400px;
+        }
+
+        .apps-section {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: auto;
+        }
+
+        .apps-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            font-family: var(--font-mono);
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--cobalt);
+        }
+
+        .apps-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 16px;
+        }
+
+        .app-card {
+            background: #FFFFFF;
+            border: 1px solid var(--hairline);
+            border-top: 3.5px solid var(--cobalt);
+            border-radius: 13px;
+            padding: 15px 18px;
+            box-shadow: 0 6px 18px rgba(17, 19, 24, 0.03);
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .app-card:nth-child(2) { border-top-color: var(--vermilion); }
+        .app-card:nth-child(3) { border-top-color: var(--emerald); }
+        .app-card:nth-child(4) { border-top-color: var(--ochre); }
+
+        .app-title {
+            font-family: var(--font-body);
+            font-size: 17.5px;
+            font-weight: 700;
+            color: var(--ink-primary);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .app-desc {
+            font-size: 15.5px;
+            line-height: 1.44;
+            color: var(--ink-secondary);
+        }
+
+        /* ===========================================
            SLIDE 7: REDESIGNED THANK YOU & Q&A SHOWCASE
            =========================================== */
         .thankyou-hero {
@@ -1426,7 +1584,7 @@
                         <span class="kicker"><span class="kicker-dot"></span>Computer Graphics Seminar Presentation</span>
                         <div class="header-right">
                             <span class="college-tag">BPCIT · Dept. of CST</span>
-                            <span>01 / 08</span>
+                            <span>01 / 13</span>
                         </div>
                     </div>
 
@@ -1533,131 +1691,109 @@
             </section>
 
             <!-- ===================================================
-                 SLIDE 02: 2D TRANSLATION (AS IN NOTES + Q&A)
+                 SLIDE 02 / 13: 2D TRANSLATION — PAGE 1 (CONCEPT & MATRIX)
                  =================================================== -->
-            <section class="slide" data-title="2D Translation">
+            <section class="slide" data-title="2D Translation — Concept">
                 <div class="slide-inner">
                     <div class="slide-header">
-                        <span class="kicker"><span class="kicker-dot"></span>01 · 2D Translation</span>
+                        <span class="kicker"><span class="kicker-dot"></span>01 · 2D Translation · Part 1 of 2</span>
                         <div class="header-right">
-                            <span class="college-tag">Rigid-Body Shift</span>
-                            <span>02 / 08</span>
+                            <span class="college-tag">Concept, Equations &amp; Matrix</span>
+                            <span>02 / 13</span>
                         </div>
                     </div>
 
                     <div class="slide-title-row">
                         <h2 class="slide-title reveal">2D Translation</h2>
-                        <p class="slide-subtitle reveal">Repositioning an object along a straight-line path from one coordinate location to another.</p>
+                        <p class="slide-subtitle reveal">Repositioning an object along a straight-line path from one coordinate location to another without altering shape.</p>
                     </div>
 
                     <div class="two-col">
-                        <div class="col-stack">
-                            <!-- Auto-revealed Definition -->
+                        <div class="col-stack topic-p1-stack">
                             <div class="card reveal d-1">
                                 <div class="card-label label-cobalt">DEFINITION &amp; KEY PROPERTIES</div>
                                 <ul class="bullet-list">
-                                    <li>It is repositioning an object along a <strong>straight-line path</strong> from <code style="font-family:var(--font-mono);">P(x, y)</code> to <code style="font-family:var(--font-mono);">P'(x', y')</code>.</li>
-                                    <li>Translation is a <strong>rigid-body transformation</strong> that moves an object <strong>without deformation</strong>.</li>
-                                    <li><strong style="color:var(--vermilion);">(tₓ, tᵧ)</strong> is called the <strong>Translation Vector</strong> or <strong>Shift Vector</strong>.</li>
+                                    <li>Moves every point of an object along a <strong>straight-line path</strong> from <code style="font-family:var(--font-mono);">P(x, y)</code> to <code style="font-family:var(--font-mono);">P'(x', y')</code>.</li>
+                                    <li>It is a <strong>rigid-body transformation</strong> — size, shape, and orientation remain completely unchanged.</li>
+                                    <li>The offsets <strong style="color:var(--vermilion);">(tₓ, tᵧ)</strong> form the <strong>Translation Vector</strong> (or Shift Vector).</li>
                                 </ul>
                             </div>
 
-                            <!-- Auto-revealed Equations & Matrix -->
                             <div class="card-cobalt reveal d-2">
-                                <div class="card-label label-cobalt">EQUATIONS &amp; 2×2 MATRIX REPRESENTATION</div>
-                                <div class="eq-row" style="margin-bottom:14px;">
+                                <div class="card-label label-cobalt">EQUATIONS &amp; MATRIX FORM (P' = P + T)</div>
+                                <div class="eq-row" style="margin-bottom:20px;">
                                     <span class="eq-chip">x' = x + tₓ</span>
                                     <span class="eq-chip">y' = y + tᵧ</span>
                                 </div>
                                 <div class="matrix-equation">
-                                    <div class="matrix m-2x1 m-compact">
+                                    <div class="matrix m-2x1">
                                         <span class="m-vermilion">x'</span>
                                         <span class="m-vermilion">y'</span>
                                     </div>
                                     <span class="matrix-op">=</span>
-                                    <div class="matrix m-2x2 m-compact">
+                                    <div class="matrix m-2x2">
                                         <span>1</span><span>0</span>
                                         <span>0</span><span>1</span>
                                     </div>
-                                    <div class="matrix m-2x1 m-compact">
+                                    <div class="matrix m-2x1">
                                         <span>x</span>
                                         <span>y</span>
                                     </div>
                                     <span class="matrix-op">+</span>
-                                    <div class="matrix m-2x1 m-compact">
+                                    <div class="matrix m-2x1">
                                         <span class="m-ochre">tₓ</span>
                                         <span class="m-ochre">tᵧ</span>
                                     </div>
                                 </div>
                             </div>
-
-                            <!-- Auto-revealed Simple Question -->
-                            <div class="card-ochre reveal d-3">
-                                <div class="card-label label-ochre">SIMPLE QUESTION</div>
-                                <p class="body-text" style="font-size:19px; color:var(--ink-primary); font-weight:600;">
-                                    Q: A point <code style="font-family:var(--font-mono);">P(2, 3)</code> is translated by shift vector <code style="font-family:var(--font-mono);">(tₓ = 4, tᵧ = 3)</code>. Find the new coordinates <code style="font-family:var(--font-mono);">P'(x', y')</code>.
-                                </p>
-                            </div>
-
-                            <!-- Single-click Reveal: Proper Answer + Final SVG Animation -->
-                            <div class="card-emerald ppt-step" data-trigger-viz="vizTrans">
-                                <div class="card-label label-emerald">PROPER ANSWER</div>
-                                <div style="font-family:var(--font-mono); font-size:18px; line-height:1.65; color:var(--ink-primary);">
-                                    x' = x + tₓ = 2 + 4 = <strong style="color:var(--emerald);">6</strong> &nbsp;&nbsp;|&nbsp;&nbsp;
-                                    y' = y + tᵧ = 3 + 3 = <strong style="color:var(--emerald);">6</strong><br>
-                                    Matrix: [2, 3]ᵀ + [4, 3]ᵀ = <strong style="color:var(--emerald);">P'(6, 6)</strong>
-                                </div>
-                            </div>
                         </div>
 
-                        <!-- Coordinate Diagram -->
+                        <!-- Static Concept Diagram for Translation -->
                         <div class="viz-card reveal">
                             <div class="viz-header">
-                                <span class="card-label label-cobalt" style="margin:0;">GEOMETRIC PATH DIAGRAM</span>
+                                <span class="card-label label-cobalt" style="margin:0;">CONCEPTUAL SHIFT DIAGRAM</span>
                                 <div class="viz-legend">
-                                    <span class="legend-item"><span class="swatch" style="background:var(--cobalt);"></span>P(x, y)</span>
-                                    <span class="legend-item"><span class="swatch" style="background:var(--vermilion);"></span>P'(x', y')</span>
+                                    <span class="legend-item"><span class="swatch" style="background:var(--cobalt);"></span>Original P(x, y)</span>
+                                    <span class="legend-item"><span class="swatch" style="background:var(--vermilion);"></span>Translated P'(x', y')</span>
                                 </div>
                             </div>
 
-                            <svg class="viz-svg" id="vizTrans" viewBox="0 0 620 460" style="flex:1;">
+                            <svg class="viz-svg" viewBox="0 0 620 460" style="flex:1;">
                                 <defs>
-                                    <pattern id="gTrans" width="40" height="40" patternUnits="userSpaceOnUse">
+                                    <pattern id="gTransConcept" width="40" height="40" patternUnits="userSpaceOnUse">
                                         <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#EAE7E0" stroke-width="1"/>
                                     </pattern>
-                                    <marker id="arrT" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto">
+                                    <marker id="arrTC" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto">
                                         <path d="M0,0 L0,6 L8,3 z" fill="#A66E1E"/>
                                     </marker>
                                 </defs>
                                 <rect x="20" y="15" width="580" height="430" rx="10" fill="#FAFAF8" stroke="#E2DFD7"/>
-                                <rect x="20" y="15" width="580" height="430" rx="10" fill="url(#gTrans)"/>
+                                <rect x="20" y="15" width="580" height="430" rx="10" fill="url(#gTransConcept)"/>
 
-                                <!-- Axes: origin (90, 390), 1 unit = 45px -->
                                 <line x1="55" y1="390" x2="570" y2="390" stroke="#111318" stroke-width="2"/>
                                 <line x1="90" y1="425" x2="90" y2="35" stroke="#111318" stroke-width="2"/>
                                 <text x="558" y="412" font-family="JetBrains Mono" font-size="14" font-weight="700">X</text>
                                 <text x="68" y="50" font-family="JetBrains Mono" font-size="14" font-weight="700">Y</text>
 
-                                <!-- P(2,3) -> (180, 255) -->
-                                <rect x="145" y="220" width="70" height="70" rx="6" fill="rgba(15, 76, 129, 0.12)" stroke="#0F4C81" stroke-width="2.5" stroke-dasharray="6 4"/>
-                                <circle cx="180" cy="255" r="6" fill="#0F4C81"/>
-                                <text x="135" y="312" font-family="JetBrains Mono" font-size="15" font-weight="700" fill="#0F4C81">P(2, 3)</text>
+                                <!-- Generic Object at P(x,y) -->
+                                <rect x="145" y="245" width="90" height="90" rx="8" fill="rgba(15, 76, 129, 0.12)" stroke="#0F4C81" stroke-width="2.5" stroke-dasharray="6 4"/>
+                                <circle cx="190" cy="290" r="6" fill="#0F4C81"/>
+                                <text x="145" y="358" font-family="JetBrains Mono" font-size="15" font-weight="700" fill="#0F4C81">P(x, y)</text>
 
-                                <!-- tx and ty guide lines -->
-                                <line x1="180" y1="255" x2="360" y2="255" stroke="#7B818E" stroke-width="1.5" stroke-dasharray="5 4"/>
-                                <line x1="360" y1="255" x2="360" y2="120" stroke="#7B818E" stroke-width="1.5" stroke-dasharray="5 4"/>
-                                <text x="255" y="276" font-family="JetBrains Mono" font-size="14" font-weight="700" fill="#A66E1E">tₓ = 4</text>
-                                <text x="372" y="195" font-family="JetBrains Mono" font-size="14" font-weight="700" fill="#A66E1E">tᵧ = 3</text>
+                                <!-- Shift guides tx, ty -->
+                                <line x1="190" y1="290" x2="410" y2="290" stroke="#7B818E" stroke-width="1.8" stroke-dasharray="5 4"/>
+                                <line x1="410" y1="290" x2="410" y2="140" stroke="#7B818E" stroke-width="1.8" stroke-dasharray="5 4"/>
+                                <text x="275" y="314" font-family="JetBrains Mono" font-size="15" font-weight="700" fill="#A66E1E">+tₓ (horizontal)</text>
+                                <text x="424" y="222" font-family="JetBrains Mono" font-size="15" font-weight="700" fill="#A66E1E">+tᵧ (vertical)</text>
 
-                                <!-- Vector Arrow -->
-                                <line x1="184" y1="252" x2="352" y2="126" stroke="#A66E1E" stroke-width="2.5" marker-end="url(#arrT)"/>
+                                <!-- Displacement vector T -->
+                                <line x1="196" y1="286" x2="402" y2="146" stroke="#A66E1E" stroke-width="3" marker-end="url(#arrTC)"/>
+                                <text x="242" y="198" font-family="JetBrains Mono" font-size="15" font-weight="700" fill="#A66E1E">T = (tₓ, tᵧ)</text>
 
-                                <!-- P'(6,6) -> (360, 120) triggered on Step 4 -->
-                                <g class="svg-anim-trans">
-                                    <rect x="325" y="85" width="70" height="70" rx="6" fill="rgba(200, 75, 49, 0.15)" stroke="#C84B31" stroke-width="3"/>
-                                    <circle cx="360" cy="120" r="6.5" fill="#C84B31"/>
-                                    <text x="366" y="75" font-family="JetBrains Mono" font-size="16" font-weight="700" fill="#C84B31">P'(6, 6)</text>
-                                </g>
+                                <!-- Translated Object at P'(x',y') -->
+                                <rect x="365" y="95" width="90" height="90" rx="8" fill="rgba(200, 75, 49, 0.15)" stroke="#C84B31" stroke-width="3"/>
+                                <circle cx="410" cy="140" r="6.5" fill="#C84B31"/>
+                                <text x="348" y="82" font-family="JetBrains Mono" font-size="15.5" font-weight="700" fill="#C84B31">P'(x + tₓ, y + tᵧ)</text>
                             </svg>
                         </div>
                     </div>
@@ -1665,144 +1801,234 @@
             </section>
 
             <!-- ===================================================
-                 SLIDE 03: 2D ROTATION (DERIVATION AS IN NOTES + Q&A)
+                 SLIDE 03 / 13: 2D TRANSLATION — PAGE 2 (Q&A + APPLICATIONS)
                  =================================================== -->
-            <section class="slide" data-title="2D Rotation">
+            <section class="slide" data-title="2D Translation — Example & Uses">
                 <div class="slide-inner">
                     <div class="slide-header">
-                        <span class="kicker"><span class="kicker-dot"></span>02 · 2D Rotation</span>
+                        <span class="kicker"><span class="kicker-dot"></span>01 · 2D Translation · Part 2 of 2</span>
                         <div class="header-right">
-                            <span class="college-tag">Anti-Clockwise &amp; Clockwise Rotation</span>
-                            <span>03 / 08</span>
+                            <span class="college-tag">Solved Example &amp; Real-Life Applications</span>
+                            <span>03 / 13</span>
                         </div>
                     </div>
 
-                    <div class="slide-title-row" style="margin-bottom:16px;">
+                    <div class="slide-title-row" style="margin-bottom:14px;">
+                        <h2 class="slide-title reveal">2D Translation — Example &amp; Applications</h2>
+                        <p class="slide-subtitle reveal">Applying the shift vector step-by-step and seeing how translation powers everyday software.</p>
+                    </div>
+
+                    <div class="page2-layout">
+                        <div class="page2-top">
+                            <div class="col-stack">
+                                <div class="card-ochre reveal d-1" style="padding:20px 26px;">
+                                    <div class="card-label label-ochre">SIMPLE QUESTION</div>
+                                    <p class="body-text" style="font-size:20px; color:var(--ink-primary); font-weight:600; line-height:1.5;">
+                                        Q: A point <code style="font-family:var(--font-mono);">P(2, 3)</code> is translated by shift vector <code style="font-family:var(--font-mono);">(tₓ = 4, tᵧ = 3)</code>. Find the new coordinates <code style="font-family:var(--font-mono);">P'(x', y')</code>.
+                                    </p>
+                                </div>
+
+                                <div class="card-emerald ppt-step" data-trigger-viz="vizTrans" style="padding:20px 26px;">
+                                    <div class="card-label label-emerald">PROPER ANSWER</div>
+                                    <div style="font-family:var(--font-mono); font-size:19px; line-height:1.7; color:var(--ink-primary);">
+                                        x' = x + tₓ = 2 + 4 = <strong style="color:var(--emerald);">6</strong> &nbsp;&nbsp;|&nbsp;&nbsp;
+                                        y' = y + tᵧ = 3 + 3 = <strong style="color:var(--emerald);">6</strong><br>
+                                        Matrix: [2, 3]ᵀ + [4, 3]ᵀ = <strong style="color:var(--emerald);">P'(6, 6)</strong>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="viz-card reveal">
+                                <div class="viz-header">
+                                    <span class="card-label label-cobalt" style="margin:0;">GEOMETRIC SOLUTION DIAGRAM</span>
+                                    <div class="viz-legend">
+                                        <span class="legend-item"><span class="swatch" style="background:var(--cobalt);"></span>P(2, 3)</span>
+                                        <span class="legend-item"><span class="swatch" style="background:var(--vermilion);"></span>P'(6, 6)</span>
+                                    </div>
+                                </div>
+
+                                <svg class="viz-svg" id="vizTrans" viewBox="0 0 620 460" style="flex:1;">
+                                    <defs>
+                                        <pattern id="gTrans" width="40" height="40" patternUnits="userSpaceOnUse">
+                                            <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#EAE7E0" stroke-width="1"/>
+                                        </pattern>
+                                        <marker id="arrT" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto">
+                                            <path d="M0,0 L0,6 L8,3 z" fill="#A66E1E"/>
+                                        </marker>
+                                    </defs>
+                                    <rect x="20" y="15" width="580" height="430" rx="10" fill="#FAFAF8" stroke="#E2DFD7"/>
+                                    <rect x="20" y="15" width="580" height="430" rx="10" fill="url(#gTrans)"/>
+
+                                    <line x1="55" y1="390" x2="570" y2="390" stroke="#111318" stroke-width="2"/>
+                                    <line x1="90" y1="425" x2="90" y2="35" stroke="#111318" stroke-width="2"/>
+                                    <text x="558" y="412" font-family="JetBrains Mono" font-size="14" font-weight="700">X</text>
+                                    <text x="68" y="50" font-family="JetBrains Mono" font-size="14" font-weight="700">Y</text>
+
+                                    <rect x="145" y="220" width="70" height="70" rx="6" fill="rgba(15, 76, 129, 0.12)" stroke="#0F4C81" stroke-width="2.5" stroke-dasharray="6 4"/>
+                                    <circle cx="180" cy="255" r="6" fill="#0F4C81"/>
+                                    <text x="135" y="312" font-family="JetBrains Mono" font-size="15" font-weight="700" fill="#0F4C81">P(2, 3)</text>
+
+                                    <line x1="180" y1="255" x2="360" y2="255" stroke="#7B818E" stroke-width="1.5" stroke-dasharray="5 4"/>
+                                    <line x1="360" y1="255" x2="360" y2="120" stroke="#7B818E" stroke-width="1.5" stroke-dasharray="5 4"/>
+                                    <text x="255" y="276" font-family="JetBrains Mono" font-size="14" font-weight="700" fill="#A66E1E">tₓ = 4</text>
+                                    <text x="372" y="195" font-family="JetBrains Mono" font-size="14" font-weight="700" fill="#A66E1E">tᵧ = 3</text>
+
+                                    <line x1="184" y1="252" x2="352" y2="126" stroke="#A66E1E" stroke-width="2.5" marker-end="url(#arrT)"/>
+
+                                    <g class="svg-anim-trans">
+                                        <rect x="325" y="85" width="70" height="70" rx="6" fill="rgba(200, 75, 49, 0.15)" stroke="#C84B31" stroke-width="3"/>
+                                        <circle cx="360" cy="120" r="6.5" fill="#C84B31"/>
+                                        <text x="366" y="75" font-family="JetBrains Mono" font-size="16" font-weight="700" fill="#C84B31">P'(6, 6)</text>
+                                    </g>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="apps-section reveal d-2">
+                            <div class="apps-header">
+                                <span>REAL-LIFE APPLICATIONS OF 2D TRANSLATION</span>
+                                <span style="color:var(--ink-muted);">4 INDUSTRY USE CASES</span>
+                            </div>
+                            <div class="apps-grid">
+                                <div class="app-card">
+                                    <div class="app-title">🎮 2D Game Sprites</div>
+                                    <p class="app-desc">Moving characters, vehicles, and projectiles across frames using velocity offsets (Δx, Δy).</p>
+                                </div>
+                                <div class="app-card">
+                                    <div class="app-title">📱 Mobile UI Drawers</div>
+                                    <p class="app-desc">Sliding menus, swipe cards, and toast notifications smoothly horizontally or vertically on screen.</p>
+                                </div>
+                                <div class="app-card">
+                                    <div class="app-title">🗺️ Digital Map Panning</div>
+                                    <p class="app-desc">Dragging Google Maps or GPS canvases to shift streets across the screen without resizing them.</p>
+                                </div>
+                                <div class="app-card">
+                                    <div class="app-title">🎬 Keyframe Motion</div>
+                                    <p class="app-desc">Animating presentation titles, overlays, and cursors along straight coordinate paths.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===================================================
+                 SLIDE 04 / 13: 2D ROTATION — PAGE 1 (DERIVATION & MATRICES)
+                 =================================================== -->
+            <section class="slide" data-title="2D Rotation — Concept">
+                <div class="slide-inner">
+                    <div class="slide-header">
+                        <span class="kicker"><span class="kicker-dot"></span>02 · 2D Rotation · Part 1 of 2</span>
+                        <div class="header-right">
+                            <span class="college-tag">Polar Derivation &amp; CCW / CW Matrices</span>
+                            <span>04 / 13</span>
+                        </div>
+                    </div>
+
+                    <div class="slide-title-row">
                         <h2 class="slide-title reveal">2D Rotation</h2>
                         <p class="slide-subtitle reveal">Rotating an object around the origin <code style="font-family:var(--font-mono);">O(0, 0)</code> by angle <code style="font-family:var(--font-mono);">θ</code> — Anti-Clockwise (+θ) &amp; Clockwise (−θ).</p>
                     </div>
 
                     <div class="two-col">
-                        <div class="col-stack" style="gap:14px;">
-                            <!-- Auto-revealed Polar Derivation -->
-                            <div class="card reveal d-1" style="padding:16px 22px;">
+                        <div class="col-stack topic-p1-stack">
+                            <!-- Larger Polar Derivation Card -->
+                            <div class="card reveal d-1">
                                 <div class="card-label label-cobalt">POLAR DERIVATION (x = r cosφ, y = r sinφ)</div>
-                                <div style="font-family:var(--font-mono); font-size:16px; line-height:1.55; color:var(--ink-primary);">
+                                <div style="font-family:var(--font-mono); font-size:21px; line-height:1.72; color:var(--ink-primary);">
                                     x' = r·cos(θ + φ) = <strong style="color:var(--cobalt);">x·cosθ − y·sinθ</strong> &nbsp;(CCW)<br>
                                     y' = r·sin(θ + φ) = <strong style="color:var(--cobalt);">x·sinθ + y·cosθ</strong> &nbsp;(CCW)
                                 </div>
                             </div>
 
-                            <!-- Auto-revealed Anti-Clockwise & Clockwise Matrix Formulas -->
-                            <div class="card-cobalt reveal d-2" style="padding:16px 22px;">
+                            <!-- Larger Anti-Clockwise & Clockwise Matrix Card -->
+                            <div class="card-cobalt reveal d-2">
                                 <div class="card-label label-cobalt">MATRIX REPRESENTATIONS (P' = R · P)</div>
-                                <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:4px;">
-                                    <div style="background:#FFFFFF; border:1px solid rgba(15,76,129,0.2); border-radius:10px; padding:10px 12px;">
-                                        <div style="font-family:var(--font-mono); font-size:13px; font-weight:700; color:var(--cobalt); margin-bottom:8px;">ANTI-CLOCKWISE (+θ)</div>
-                                        <div class="matrix-equation" style="gap:8px;">
-                                            <div class="matrix m-2x1 m-compact" style="font-size:14px; padding:4px 8px;">
+                                <div style="display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:8px;">
+                                    <div style="background:#FFFFFF; border:1px solid rgba(15,76,129,0.22); border-radius:12px; padding:16px 18px;">
+                                        <div style="font-family:var(--font-mono); font-size:14.5px; font-weight:700; color:var(--cobalt); margin-bottom:12px;">ANTI-CLOCKWISE (+θ)</div>
+                                        <div class="matrix-equation" style="gap:9px; justify-content:center;">
+                                            <div class="matrix m-2x1" style="font-size:17px; padding:6px 10px;">
                                                 <span class="m-vermilion">x'</span>
                                                 <span class="m-vermilion">y'</span>
                                             </div>
-                                            <span class="matrix-op" style="font-size:16px;">=</span>
-                                            <div class="matrix m-2x2 m-compact" style="font-size:14px; padding:4px 9px; gap:4px 10px;">
+                                            <span class="matrix-op" style="font-size:19px;">=</span>
+                                            <div class="matrix m-2x2" style="font-size:17px; padding:6px 12px; gap:6px 12px;">
                                                 <span class="m-cobalt">cosθ</span><span class="m-vermilion">−sinθ</span>
                                                 <span class="m-cobalt">sinθ</span><span class="m-cobalt">cosθ</span>
                                             </div>
-                                            <div class="matrix m-2x1 m-compact" style="font-size:14px; padding:4px 8px;">
+                                            <div class="matrix m-2x1" style="font-size:17px; padding:6px 10px;">
                                                 <span>x</span>
                                                 <span>y</span>
                                             </div>
                                         </div>
                                     </div>
 
-                                    <div style="background:#FFFFFF; border:1px solid rgba(200,75,49,0.22); border-radius:10px; padding:10px 12px;">
-                                        <div style="font-family:var(--font-mono); font-size:13px; font-weight:700; color:var(--vermilion); margin-bottom:8px;">CLOCKWISE (−θ)</div>
-                                        <div class="matrix-equation" style="gap:8px;">
-                                            <div class="matrix m-2x1 m-compact" style="font-size:14px; padding:4px 8px;">
+                                    <div style="background:#FFFFFF; border:1px solid rgba(200,75,49,0.24); border-radius:12px; padding:16px 18px;">
+                                        <div style="font-family:var(--font-mono); font-size:14.5px; font-weight:700; color:var(--vermilion); margin-bottom:12px;">CLOCKWISE (−θ)</div>
+                                        <div class="matrix-equation" style="gap:9px; justify-content:center;">
+                                            <div class="matrix m-2x1" style="font-size:17px; padding:6px 10px;">
                                                 <span class="m-vermilion">x'</span>
                                                 <span class="m-vermilion">y'</span>
                                             </div>
-                                            <span class="matrix-op" style="font-size:16px;">=</span>
-                                            <div class="matrix m-2x2 m-compact" style="font-size:14px; padding:4px 9px; gap:4px 10px;">
+                                            <span class="matrix-op" style="font-size:19px;">=</span>
+                                            <div class="matrix m-2x2" style="font-size:17px; padding:6px 12px; gap:6px 12px;">
                                                 <span class="m-cobalt">cosθ</span><span class="m-emerald">sinθ</span>
                                                 <span class="m-vermilion">−sinθ</span><span class="m-cobalt">cosθ</span>
                                             </div>
-                                            <div class="matrix m-2x1 m-compact" style="font-size:14px; padding:4px 8px;">
+                                            <div class="matrix m-2x1" style="font-size:17px; padding:6px 10px;">
                                                 <span>x</span>
                                                 <span>y</span>
                                             </div>
                                         </div>
                                     </div>
-                                </div>
-                            </div>
-
-                            <!-- Auto-revealed Simple Question -->
-                            <div class="card-ochre reveal d-3" style="padding:16px 22px;">
-                                <div class="card-label label-ochre">SIMPLE QUESTION</div>
-                                <p class="body-text" style="font-size:18px; color:var(--ink-primary); font-weight:600;">
-                                    Q: Rotate point <code style="font-family:var(--font-mono);">P(4, 2)</code> around the origin by <code style="font-family:var(--font-mono);">θ = 90°</code> anti-clockwise. Find <code style="font-family:var(--font-mono);">P'(x', y')</code>.
-                                </p>
-                            </div>
-
-                            <!-- Single-click Reveal: Proper Answer + Final SVG Animation -->
-                            <div class="card-emerald ppt-step" data-trigger-viz="vizRot" style="padding:16px 22px;">
-                                <div class="card-label label-emerald">PROPER ANSWER (cos 90° = 0, sin 90° = 1)</div>
-                                <div style="font-family:var(--font-mono); font-size:17px; line-height:1.62; color:var(--ink-primary);">
-                                    x' = 4(0) − 2(1) = <strong style="color:var(--emerald);">−2</strong> &nbsp;|&nbsp;
-                                    y' = 4(1) + 2(0) = <strong style="color:var(--emerald);">4</strong><br>
-                                    Matrix: [0 −1; 1 0] · [4, 2]ᵀ = <strong style="color:var(--emerald);">P'(-2, 4)</strong>
                                 </div>
                             </div>
                         </div>
 
+                        <!-- Polar Rotation Concept Diagram -->
                         <div class="viz-card reveal">
                             <div class="viz-header">
-                                <span class="card-label label-cobalt" style="margin:0;">POLAR ROTATION DIAGRAM</span>
+                                <span class="card-label label-cobalt" style="margin:0;">POLAR ROTATION GEOMETRY</span>
                                 <div class="viz-legend">
-                                    <span class="legend-item"><span class="swatch" style="background:var(--cobalt);"></span>P(x, y) at φ</span>
-                                    <span class="legend-item"><span class="swatch" style="background:var(--vermilion);"></span>P'(x', y') at φ+θ</span>
+                                    <span class="legend-item"><span class="swatch" style="background:var(--cobalt);"></span>Initial P(r, φ)</span>
+                                    <span class="legend-item"><span class="swatch" style="background:var(--vermilion);"></span>Rotated P'(r, φ+θ)</span>
                                 </div>
                             </div>
 
-                            <svg class="viz-svg" id="vizRot" viewBox="0 0 620 460" style="flex:1;">
+                            <svg class="viz-svg" viewBox="0 0 620 460" style="flex:1;">
                                 <defs>
-                                    <pattern id="gRot" width="40" height="40" patternUnits="userSpaceOnUse">
+                                    <pattern id="gRotConcept" width="40" height="40" patternUnits="userSpaceOnUse">
                                         <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#EAE7E0" stroke-width="1"/>
                                     </pattern>
                                 </defs>
                                 <rect x="20" y="15" width="580" height="430" rx="10" fill="#FAFAF8" stroke="#E2DFD7"/>
-                                <rect x="20" y="15" width="580" height="430" rx="10" fill="url(#gRot)"/>
+                                <rect x="20" y="15" width="580" height="430" rx="10" fill="url(#gRotConcept)"/>
 
-                                <!-- Origin at (250, 315); 1 unit = 44px -->
-                                <line x1="45" y1="315" x2="575" y2="315" stroke="#111318" stroke-width="2"/>
+                                <line x1="45" y1="325" x2="575" y2="325" stroke="#111318" stroke-width="2"/>
                                 <line x1="250" y1="425" x2="250" y2="35" stroke="#111318" stroke-width="2"/>
-                                <text x="205" y="340" font-family="JetBrains Mono" font-size="13" fill="#525866">O(0,0)</text>
-                                <text x="562" y="336" font-family="JetBrains Mono" font-size="14" font-weight="700">X</text>
+                                <text x="202" y="348" font-family="JetBrains Mono" font-size="13.5" fill="#525866">O(0,0)</text>
+                                <text x="560" y="346" font-family="JetBrains Mono" font-size="14" font-weight="700">X</text>
                                 <text x="230" y="50" font-family="JetBrains Mono" font-size="14" font-weight="700">Y</text>
 
-                                <!-- Radius circle r = sqrt(20)*44 = 196.7px -->
-                                <circle cx="250" cy="315" r="196.7" fill="none" stroke="#D8D4C9" stroke-width="1.5" stroke-dasharray="5 5"/>
+                                <!-- Orbit arc radius = 200px -->
+                                <circle cx="250" cy="325" r="200" fill="none" stroke="#D8D4C9" stroke-width="1.8" stroke-dasharray="6 5"/>
 
-                                <!-- P(4,2) -> (250+176, 315-88) = (426, 227) -->
-                                <line x1="250" y1="315" x2="426" y2="227" stroke="#0F4C81" stroke-width="3" stroke-dasharray="6 4"/>
-                                <line x1="426" y1="227" x2="426" y2="315" stroke="#7B818E" stroke-width="1.5" stroke-dasharray="4 4"/>
-                                <circle cx="426" cy="227" r="6.5" fill="#0F4C81"/>
-                                <text x="438" y="222" font-family="JetBrains Mono" font-size="15" font-weight="700" fill="#0F4C81">P(4, 2)</text>
-                                <text x="330" y="298" font-family="JetBrains Mono" font-size="14" font-weight="700" fill="#0F4C81">φ</text>
-                                <text x="350" y="255" font-family="JetBrains Mono" font-size="14" fill="#525866">r</text>
+                                <!-- P(r, phi) at 25 deg -->
+                                <line x1="250" y1="325" x2="431" y2="240" stroke="#0F4C81" stroke-width="3" stroke-dasharray="6 4"/>
+                                <circle cx="431" cy="240" r="7" fill="#0F4C81"/>
+                                <text x="442" y="236" font-family="JetBrains Mono" font-size="15" font-weight="700" fill="#0F4C81">P(x, y)</text>
+                                <text x="336" y="314" font-family="JetBrains Mono" font-size="15" font-weight="700" fill="#0F4C81">φ</text>
+                                <text x="352" y="268" font-family="JetBrains Mono" font-size="15" fill="#525866">r</text>
 
-                                <!-- 90 deg angle arc -->
-                                <path d="M 340 270 A 100 100 0 0 0 205 225" fill="none" stroke="#A66E1E" stroke-width="2.5"/>
-                                <text x="292" y="192" font-family="JetBrains Mono" font-size="15" font-weight="700" fill="#A66E1E">θ = 90°</text>
+                                <!-- CCW Rotation Arc +theta -->
+                                <path d="M 358 274 A 120 120 0 0 0 286 210" fill="none" stroke="#1B6B5A" stroke-width="3"/>
+                                <text x="342" y="206" font-family="JetBrains Mono" font-size="15" font-weight="700" fill="#1B6B5A">+θ (CCW)</text>
 
-                                <!-- P'(-2,4) -> (250-88, 315-176) = (162, 139) -->
-                                <g class="svg-anim-rot" style="transform-origin: 250px 315px;">
-                                    <line x1="250" y1="315" x2="162" y2="139" stroke="#C84B31" stroke-width="3.5"/>
-                                    <line x1="162" y1="139" x2="162" y2="315" stroke="#C84B31" stroke-width="1.2" stroke-dasharray="4 4"/>
-                                    <circle cx="162" cy="139" r="7" fill="#C84B31"/>
-                                    <text x="64" y="132" font-family="JetBrains Mono" font-size="15" font-weight="700" fill="#C84B31">P'(-2, 4)</text>
-                                </g>
+                                <!-- P'(r, phi + theta) at 72 deg -->
+                                <line x1="250" y1="325" x2="312" y2="135" stroke="#C84B31" stroke-width="3.5"/>
+                                <circle cx="312" cy="135" r="7" fill="#C84B31"/>
+                                <text x="322" y="128" font-family="JetBrains Mono" font-size="15.5" font-weight="700" fill="#C84B31">P'(x', y')</text>
                             </svg>
                         </div>
                     </div>
@@ -1810,15 +2036,127 @@
             </section>
 
             <!-- ===================================================
-                 SLIDE 04: 2D SCALING (AS IN NOTES + Q&A)
+                 SLIDE 05 / 13: 2D ROTATION — PAGE 2 (Q&A + APPLICATIONS)
                  =================================================== -->
-            <section class="slide" data-title="2D Scaling">
+            <section class="slide" data-title="2D Rotation — Example & Uses">
                 <div class="slide-inner">
                     <div class="slide-header">
-                        <span class="kicker"><span class="kicker-dot"></span>03 · 2D Scaling</span>
+                        <span class="kicker"><span class="kicker-dot"></span>02 · 2D Rotation · Part 2 of 2</span>
                         <div class="header-right">
-                            <span class="college-tag">Altering Object Size</span>
-                            <span>04 / 08</span>
+                            <span class="college-tag">Solved Example &amp; Real-Life Applications</span>
+                            <span>05 / 13</span>
+                        </div>
+                    </div>
+
+                    <div class="slide-title-row" style="margin-bottom:14px;">
+                        <h2 class="slide-title reveal">2D Rotation — Example &amp; Applications</h2>
+                        <p class="slide-subtitle reveal">Solving a 90° anti-clockwise rotation problem and exploring real-world uses of angular matrices.</p>
+                    </div>
+
+                    <div class="page2-layout">
+                        <div class="page2-top">
+                            <div class="col-stack">
+                                <div class="card-ochre reveal d-1" style="padding:20px 26px;">
+                                    <div class="card-label label-ochre">SIMPLE QUESTION</div>
+                                    <p class="body-text" style="font-size:20px; color:var(--ink-primary); font-weight:600; line-height:1.5;">
+                                        Q: Rotate point <code style="font-family:var(--font-mono);">P(4, 2)</code> around the origin by <code style="font-family:var(--font-mono);">θ = 90°</code> anti-clockwise. Find <code style="font-family:var(--font-mono);">P'(x', y')</code>.
+                                    </p>
+                                </div>
+
+                                <div class="card-emerald ppt-step" data-trigger-viz="vizRot" style="padding:20px 26px;">
+                                    <div class="card-label label-emerald">PROPER ANSWER (cos 90° = 0, sin 90° = 1)</div>
+                                    <div style="font-family:var(--font-mono); font-size:19px; line-height:1.7; color:var(--ink-primary);">
+                                        x' = 4(0) − 2(1) = <strong style="color:var(--emerald);">−2</strong> &nbsp;|&nbsp;
+                                        y' = 4(1) + 2(0) = <strong style="color:var(--emerald);">4</strong><br>
+                                        Matrix: [0 −1; 1 0] · [4, 2]ᵀ = <strong style="color:var(--emerald);">P'(-2, 4)</strong>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="viz-card reveal">
+                                <div class="viz-header">
+                                    <span class="card-label label-cobalt" style="margin:0;">POLAR ROTATION SOLUTION</span>
+                                    <div class="viz-legend">
+                                        <span class="legend-item"><span class="swatch" style="background:var(--cobalt);"></span>P(4, 2)</span>
+                                        <span class="legend-item"><span class="swatch" style="background:var(--vermilion);"></span>P'(-2, 4)</span>
+                                    </div>
+                                </div>
+
+                                <svg class="viz-svg" id="vizRot" viewBox="0 0 620 460" style="flex:1;">
+                                    <defs>
+                                        <pattern id="gRot" width="40" height="40" patternUnits="userSpaceOnUse">
+                                            <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#EAE7E0" stroke-width="1"/>
+                                        </pattern>
+                                    </defs>
+                                    <rect x="20" y="15" width="580" height="430" rx="10" fill="#FAFAF8" stroke="#E2DFD7"/>
+                                    <rect x="20" y="15" width="580" height="430" rx="10" fill="url(#gRot)"/>
+
+                                    <line x1="45" y1="315" x2="575" y2="315" stroke="#111318" stroke-width="2"/>
+                                    <line x1="250" y1="425" x2="250" y2="35" stroke="#111318" stroke-width="2"/>
+                                    <text x="205" y="340" font-family="JetBrains Mono" font-size="13" fill="#525866">O(0,0)</text>
+                                    <text x="562" y="336" font-family="JetBrains Mono" font-size="14" font-weight="700">X</text>
+                                    <text x="230" y="50" font-family="JetBrains Mono" font-size="14" font-weight="700">Y</text>
+
+                                    <circle cx="250" cy="315" r="196.7" fill="none" stroke="#D8D4C9" stroke-width="1.5" stroke-dasharray="5 5"/>
+
+                                    <line x1="250" y1="315" x2="426" y2="227" stroke="#0F4C81" stroke-width="3" stroke-dasharray="6 4"/>
+                                    <line x1="426" y1="227" x2="426" y2="315" stroke="#7B818E" stroke-width="1.5" stroke-dasharray="4 4"/>
+                                    <circle cx="426" cy="227" r="6.5" fill="#0F4C81"/>
+                                    <text x="438" y="222" font-family="JetBrains Mono" font-size="15" font-weight="700" fill="#0F4C81">P(4, 2)</text>
+                                    <text x="330" y="298" font-family="JetBrains Mono" font-size="14" font-weight="700" fill="#0F4C81">φ</text>
+                                    <text x="350" y="255" font-family="JetBrains Mono" font-size="14" fill="#525866">r</text>
+
+                                    <path d="M 340 270 A 100 100 0 0 0 205 225" fill="none" stroke="#A66E1E" stroke-width="2.5"/>
+                                    <text x="292" y="192" font-family="JetBrains Mono" font-size="15" font-weight="700" fill="#A66E1E">θ = 90°</text>
+
+                                    <g class="svg-anim-rot" style="transform-origin: 250px 315px;">
+                                        <line x1="250" y1="315" x2="162" y2="139" stroke="#C84B31" stroke-width="3.5"/>
+                                        <line x1="162" y1="139" x2="162" y2="315" stroke="#C84B31" stroke-width="1.2" stroke-dasharray="4 4"/>
+                                        <circle cx="162" cy="139" r="7" fill="#C84B31"/>
+                                        <text x="64" y="132" font-family="JetBrains Mono" font-size="15" font-weight="700" fill="#C84B31">P'(-2, 4)</text>
+                                    </g>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="apps-section reveal d-2">
+                            <div class="apps-header">
+                                <span>REAL-LIFE APPLICATIONS OF 2D ROTATION</span>
+                                <span style="color:var(--ink-muted);">4 INDUSTRY USE CASES</span>
+                            </div>
+                            <div class="apps-grid">
+                                <div class="app-card">
+                                    <div class="app-title">🕹️ Steering &amp; Aiming</div>
+                                    <p class="app-desc">Turning top-down game vehicles, spaceships, and turrets cleanly toward mouse or joystick angles.</p>
+                                </div>
+                                <div class="app-card">
+                                    <div class="app-title">📷 Photo Orientation</div>
+                                    <p class="app-desc">Rotating smartphone photos, scanned PDFs, and design layers by 90°, 180°, or straighten angles.</p>
+                                </div>
+                                <div class="app-card">
+                                    <div class="app-title">⏱️ Gauges &amp; Clocks</div>
+                                    <p class="app-desc">Spinning watch needles, car speedometers, and radar sweeps smoothly around a fixed center pivot.</p>
+                                </div>
+                                <div class="app-card">
+                                    <div class="app-title">🤖 2D Robotic Arms</div>
+                                    <p class="app-desc">Computing joint angles in industrial pick-and-place robots so end effectors reach exact coordinates.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===================================================
+                 SLIDE 06 / 13: 2D SCALING — PAGE 1 (CONCEPT & MATRIX)
+                 =================================================== -->
+            <section class="slide" data-title="2D Scaling — Concept">
+                <div class="slide-inner">
+                    <div class="slide-header">
+                        <span class="kicker"><span class="kicker-dot"></span>03 · 2D Scaling · Part 1 of 2</span>
+                        <div class="header-right">
+                            <span class="college-tag">Conditions &amp; Matrix Form</span>
+                            <span>06 / 13</span>
                         </div>
                     </div>
 
@@ -1828,110 +2166,86 @@
                     </div>
 
                     <div class="two-col">
-                        <div class="col-stack" style="gap:15px;">
-                            <!-- Auto-revealed Definition & Cases -->
+                        <div class="col-stack topic-p1-stack">
                             <div class="card reveal d-1">
                                 <div class="card-label label-cobalt">DEFINITION &amp; SCALING CONDITIONS</div>
-                                <p class="body-text" style="font-size:18px; margin-bottom:10px;">
-                                    Scaling of a polygon multiplies each vertex <code style="font-family:var(--font-mono);">(x, y)</code> by scaling factors <code style="font-family:var(--font-mono);">Sₓ, Sᵧ</code>:
+                                <p class="body-text" style="margin-bottom:18px;">
+                                    Scaling multiplies every vertex <code style="font-family:var(--font-mono);">(x, y)</code> by scaling factors <code style="font-family:var(--font-mono);">Sₓ, Sᵧ</code> along the X and Y axes:
                                 </p>
-                                <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:10px; font-family:var(--font-mono); font-size:15px;">
-                                    <div style="background:#fff; border:1px solid var(--hairline); padding:8px 10px; border-radius:8px;">
-                                        <strong>0 &lt; Sₓ,Sᵧ &lt; 1</strong><br><span style="color:var(--vermilion);">Size ↓ (Shrink)</span>
+                                <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:14px; font-family:var(--font-mono); font-size:18px;">
+                                    <div style="background:#fff; border:1px solid var(--hairline-strong); padding:14px 16px; border-radius:10px; line-height:1.5;">
+                                        <strong>0 &lt; S &lt; 1</strong><br><span style="color:var(--vermilion); font-weight:600;">Shrink Object</span>
                                     </div>
-                                    <div style="background:#fff; border:1px solid var(--hairline); padding:8px 10px; border-radius:8px;">
-                                        <strong>Sₓ,Sᵧ &gt; 1</strong><br><span style="color:var(--emerald);">Size ↑ (Enlarge)</span>
+                                    <div style="background:#fff; border:1px solid var(--hairline-strong); padding:14px 16px; border-radius:10px; line-height:1.5;">
+                                        <strong>Sₓ, Sᵧ &gt; 1</strong><br><span style="color:var(--emerald); font-weight:600;">Enlarge Object</span>
                                     </div>
-                                    <div style="background:#fff; border:1px solid var(--hairline); padding:8px 10px; border-radius:8px;">
-                                        <strong>Sₓ = Sᵧ</strong><br><span style="color:var(--cobalt);">Uniform Scaling</span>
+                                    <div style="background:#fff; border:1px solid var(--hairline-strong); padding:14px 16px; border-radius:10px; line-height:1.5;">
+                                        <strong>Sₓ = Sᵧ</strong><br><span style="color:var(--cobalt); font-weight:600;">Uniform Scale</span>
                                     </div>
                                 </div>
                             </div>
 
-                            <!-- Auto-revealed Equations & Matrix -->
                             <div class="card-cobalt reveal d-2">
                                 <div class="card-label label-cobalt">EQUATIONS &amp; MATRIX FORM (P' = S · P)</div>
-                                <div style="display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap;">
-                                    <div class="eq-chip" style="font-size:19px; line-height:1.6;">
+                                <div style="display:flex; align-items:center; justify-content:space-between; gap:24px; flex-wrap:wrap;">
+                                    <div class="eq-chip" style="line-height:1.65;">
                                         x' = x · Sₓ<br>y' = y · Sᵧ
                                     </div>
                                     <div class="matrix-equation">
-                                        <div class="matrix m-2x1 m-compact">
+                                        <div class="matrix m-2x1">
                                             <span class="m-vermilion">x'</span>
                                             <span class="m-vermilion">y'</span>
                                         </div>
                                         <span class="matrix-op">=</span>
-                                        <div class="matrix m-2x2 m-compact">
+                                        <div class="matrix m-2x2">
                                             <span class="m-cobalt">Sₓ</span><span>0</span>
                                             <span>0</span><span class="m-cobalt">Sᵧ</span>
                                         </div>
-                                        <div class="matrix m-2x1 m-compact">
+                                        <div class="matrix m-2x1">
                                             <span>x</span>
                                             <span>y</span>
                                         </div>
                                     </div>
                                 </div>
                             </div>
-
-                            <!-- Auto-revealed Simple Question -->
-                            <div class="card-ochre reveal d-3">
-                                <div class="card-label label-ochre">SIMPLE QUESTION</div>
-                                <p class="body-text" style="font-size:19px; color:var(--ink-primary); font-weight:600;">
-                                    Q: Scale a triangle with vertices <code style="font-family:var(--font-mono);">A(1, 1), B(3, 1), C(2, 3)</code> using scaling factors <code style="font-family:var(--font-mono);">Sₓ = 2, Sᵧ = 3</code>.
-                                </p>
-                            </div>
-
-                            <!-- Single-click Reveal: Proper Answer + Final SVG Animation -->
-                            <div class="card-emerald ppt-step" data-trigger-viz="vizScale">
-                                <div class="card-label label-emerald">PROPER ANSWER</div>
-                                <div style="font-family:var(--font-mono); font-size:17px; line-height:1.65; color:var(--ink-primary);">
-                                    A(1, 1) → (1×2, 1×3) = <strong style="color:var(--emerald);">A'(2, 3)</strong><br>
-                                    B(3, 1) → (3×2, 1×3) = <strong style="color:var(--emerald);">B'(6, 3)</strong><br>
-                                    C(2, 3) → (2×2, 3×3) = <strong style="color:var(--emerald);">C'(4, 9)</strong>
-                                </div>
-                            </div>
                         </div>
 
+                        <!-- Concept Diagram for Scaling Cases -->
                         <div class="viz-card reveal">
                             <div class="viz-header">
-                                <span class="card-label label-cobalt" style="margin:0;">SCALING TRIANGLE ABC (Sₓ=2, Sᵧ=3)</span>
+                                <span class="card-label label-cobalt" style="margin:0;">UNIFORM vs NON-UNIFORM SCALING</span>
                                 <div class="viz-legend">
-                                    <span class="legend-item"><span class="swatch" style="background:var(--cobalt);"></span>Original ABC</span>
-                                    <span class="legend-item"><span class="swatch" style="background:var(--vermilion);"></span>Scaled A'B'C'</span>
+                                    <span class="legend-item"><span class="swatch" style="background:var(--cobalt);"></span>Original (S=1)</span>
+                                    <span class="legend-item"><span class="swatch" style="background:var(--emerald);"></span>Enlarged (S&gt;1)</span>
+                                    <span class="legend-item"><span class="swatch" style="background:var(--vermilion);"></span>Shrunk (S&lt;1)</span>
                                 </div>
                             </div>
 
-                            <svg class="viz-svg" id="vizScale" viewBox="0 0 620 460" style="flex:1;">
+                            <svg class="viz-svg" viewBox="0 0 620 460" style="flex:1;">
                                 <defs>
-                                    <pattern id="gScale" width="40" height="40" patternUnits="userSpaceOnUse">
+                                    <pattern id="gScaleConcept" width="40" height="40" patternUnits="userSpaceOnUse">
                                         <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#EAE7E0" stroke-width="1"/>
                                     </pattern>
                                 </defs>
                                 <rect x="20" y="15" width="580" height="430" rx="10" fill="#FAFAF8" stroke="#E2DFD7"/>
-                                <rect x="20" y="15" width="580" height="430" rx="10" fill="url(#gScale)"/>
+                                <rect x="20" y="15" width="580" height="430" rx="10" fill="url(#gScaleConcept)"/>
 
-                                <!-- Origin at (90, 385), X=48px/u, Y=35px/u -->
                                 <line x1="50" y1="385" x2="575" y2="385" stroke="#111318" stroke-width="2"/>
                                 <line x1="90" y1="425" x2="90" y2="35" stroke="#111318" stroke-width="2"/>
                                 <text x="560" y="408" font-family="JetBrains Mono" font-size="14" font-weight="700">X</text>
                                 <text x="68" y="50" font-family="JetBrains Mono" font-size="14" font-weight="700">Y</text>
 
-                                <!-- Original: A(1,1)->(138,350), B(3,1)->(234,350), C(2,3)->(186,280) -->
-                                <polygon points="138,350 234,350 186,280" fill="rgba(15, 76, 129, 0.14)" stroke="#0F4C81" stroke-width="2.5" stroke-dasharray="6 4"/>
-                                <text x="108" y="370" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#0F4C81">A(1,1)</text>
-                                <text x="234" y="370" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#0F4C81">B(3,1)</text>
-                                <text x="192" y="274" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#0F4C81">C(2,3)</text>
+                                <!-- Enlarged (Sx=2, Sy=2) -->
+                                <rect x="130" y="145" width="280" height="200" rx="8" fill="rgba(27, 107, 90, 0.09)" stroke="#1B6B5A" stroke-width="2.8"/>
+                                <text x="275" y="132" font-family="JetBrains Mono" font-size="14.5" font-weight="700" fill="#1B6B5A">Enlarged (Sₓ &gt; 1, Sᵧ &gt; 1)</text>
 
-                                <!-- Scaled: A'(2,3)->(186,280), B'(6,3)->(378,280), C'(4,9)->(282,70) -->
-                                <g class="svg-anim-scale" style="transform-origin: 90px 385px;">
-                                    <polygon points="186,280 378,280 282,70" fill="rgba(200, 75, 49, 0.14)" stroke="#C84B31" stroke-width="3"/>
-                                    <circle cx="186" cy="280" r="5" fill="#C84B31"/>
-                                    <circle cx="378" cy="280" r="5" fill="#C84B31"/>
-                                    <circle cx="282" cy="70" r="5" fill="#C84B31"/>
-                                    <text x="108" y="284" font-family="JetBrains Mono" font-size="14" font-weight="700" fill="#C84B31">A'(2,3)</text>
-                                    <text x="388" y="284" font-family="JetBrains Mono" font-size="14" font-weight="700" fill="#C84B31">B'(6,3)</text>
-                                    <text x="294" y="74" font-family="JetBrains Mono" font-size="14" font-weight="700" fill="#C84B31">C'(4,9)</text>
-                                </g>
+                                <!-- Original (Sx=1, Sy=1) -->
+                                <rect x="130" y="245" width="140" height="100" rx="6" fill="rgba(15, 76, 129, 0.14)" stroke="#0F4C81" stroke-width="2.5" stroke-dasharray="6 4"/>
+                                <text x="150" y="236" font-family="JetBrains Mono" font-size="14" font-weight="700" fill="#0F4C81">Original</text>
+
+                                <!-- Shrunk (0 < S < 1) -->
+                                <rect x="130" y="295" width="70" height="50" rx="5" fill="rgba(200, 75, 49, 0.16)" stroke="#C84B31" stroke-width="2.5"/>
+                                <text x="136" y="366" font-family="JetBrains Mono" font-size="13.5" font-weight="700" fill="#C84B31">Shrunk (0&lt;S&lt;1)</text>
                             </svg>
                         </div>
                     </div>
@@ -1939,120 +2253,222 @@
             </section>
 
             <!-- ===================================================
-                 SLIDE 05: 2D REFLECTION (ALL 5 CASES IN 2x2 FORM + Q&A)
+                 SLIDE 07 / 13: 2D SCALING — PAGE 2 (Q&A + APPLICATIONS)
                  =================================================== -->
-            <section class="slide" data-title="2D Reflection">
+            <section class="slide" data-title="2D Scaling — Example & Uses">
                 <div class="slide-inner">
                     <div class="slide-header">
-                        <span class="kicker"><span class="kicker-dot"></span>04 · 2D Reflection</span>
+                        <span class="kicker"><span class="kicker-dot"></span>03 · 2D Scaling · Part 2 of 2</span>
                         <div class="header-right">
-                            <span class="college-tag">180° Mirror Image Across Axis</span>
-                            <span>05 / 08</span>
+                            <span class="college-tag">Solved Example &amp; Real-Life Applications</span>
+                            <span>07 / 13</span>
                         </div>
                     </div>
 
-                    <div class="slide-title-row" style="margin-bottom:18px;">
+                    <div class="slide-title-row" style="margin-bottom:14px;">
+                        <h2 class="slide-title reveal">2D Scaling — Example &amp; Applications</h2>
+                        <p class="slide-subtitle reveal">Applying non-uniform scaling to triangle vertices and examining practical computer graphics uses.</p>
+                    </div>
+
+                    <div class="page2-layout">
+                        <div class="page2-top">
+                            <div class="col-stack">
+                                <div class="card-ochre reveal d-1" style="padding:20px 26px;">
+                                    <div class="card-label label-ochre">SIMPLE QUESTION</div>
+                                    <p class="body-text" style="font-size:20px; color:var(--ink-primary); font-weight:600; line-height:1.5;">
+                                        Q: Scale a triangle with vertices <code style="font-family:var(--font-mono);">A(1, 1), B(3, 1), C(2, 3)</code> using scaling factors <code style="font-family:var(--font-mono);">Sₓ = 2, Sᵧ = 3</code>.
+                                    </p>
+                                </div>
+
+                                <div class="card-emerald ppt-step" data-trigger-viz="vizScale" style="padding:20px 26px;">
+                                    <div class="card-label label-emerald">PROPER ANSWER</div>
+                                    <div style="font-family:var(--font-mono); font-size:18.5px; line-height:1.68; color:var(--ink-primary);">
+                                        A(1, 1) → (1×2, 1×3) = <strong style="color:var(--emerald);">A'(2, 3)</strong><br>
+                                        B(3, 1) → (3×2, 1×3) = <strong style="color:var(--emerald);">B'(6, 3)</strong><br>
+                                        C(2, 3) → (2×2, 3×3) = <strong style="color:var(--emerald);">C'(4, 9)</strong>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="viz-card reveal">
+                                <div class="viz-header">
+                                    <span class="card-label label-cobalt" style="margin:0;">SCALING TRIANGLE ABC (Sₓ=2, Sᵧ=3)</span>
+                                    <div class="viz-legend">
+                                        <span class="legend-item"><span class="swatch" style="background:var(--cobalt);"></span>Original ABC</span>
+                                        <span class="legend-item"><span class="swatch" style="background:var(--vermilion);"></span>Scaled A'B'C'</span>
+                                    </div>
+                                </div>
+
+                                <svg class="viz-svg" id="vizScale" viewBox="0 0 620 460" style="flex:1;">
+                                    <defs>
+                                        <pattern id="gScale" width="40" height="40" patternUnits="userSpaceOnUse">
+                                            <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#EAE7E0" stroke-width="1"/>
+                                        </pattern>
+                                    </defs>
+                                    <rect x="20" y="15" width="580" height="430" rx="10" fill="#FAFAF8" stroke="#E2DFD7"/>
+                                    <rect x="20" y="15" width="580" height="430" rx="10" fill="url(#gScale)"/>
+
+                                    <line x1="50" y1="385" x2="575" y2="385" stroke="#111318" stroke-width="2"/>
+                                    <line x1="90" y1="425" x2="90" y2="35" stroke="#111318" stroke-width="2"/>
+                                    <text x="560" y="408" font-family="JetBrains Mono" font-size="14" font-weight="700">X</text>
+                                    <text x="68" y="50" font-family="JetBrains Mono" font-size="14" font-weight="700">Y</text>
+
+                                    <polygon points="138,350 234,350 186,280" fill="rgba(15, 76, 129, 0.14)" stroke="#0F4C81" stroke-width="2.5" stroke-dasharray="6 4"/>
+                                    <text x="108" y="370" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#0F4C81">A(1,1)</text>
+                                    <text x="234" y="370" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#0F4C81">B(3,1)</text>
+                                    <text x="192" y="274" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#0F4C81">C(2,3)</text>
+
+                                    <g class="svg-anim-scale" style="transform-origin: 90px 385px;">
+                                        <polygon points="186,280 378,280 282,70" fill="rgba(200, 75, 49, 0.14)" stroke="#C84B31" stroke-width="3"/>
+                                        <circle cx="186" cy="280" r="5" fill="#C84B31"/>
+                                        <circle cx="378" cy="280" r="5" fill="#C84B31"/>
+                                        <circle cx="282" cy="70" r="5" fill="#C84B31"/>
+                                        <text x="108" y="284" font-family="JetBrains Mono" font-size="14" font-weight="700" fill="#C84B31">A'(2,3)</text>
+                                        <text x="388" y="284" font-family="JetBrains Mono" font-size="14" font-weight="700" fill="#C84B31">B'(6,3)</text>
+                                        <text x="294" y="74" font-family="JetBrains Mono" font-size="14" font-weight="700" fill="#C84B31">C'(4,9)</text>
+                                    </g>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="apps-section reveal d-2">
+                            <div class="apps-header">
+                                <span>REAL-LIFE APPLICATIONS OF 2D SCALING</span>
+                                <span style="color:var(--ink-muted);">4 INDUSTRY USE CASES</span>
+                            </div>
+                            <div class="apps-grid">
+                                <div class="app-card">
+                                    <div class="app-title">🔍 Pinch-to-Zoom UI</div>
+                                    <p class="app-desc">Zooming in and out on maps, PDFs, and web graphics using uniform scaling factors (Sₓ = Sᵧ).</p>
+                                </div>
+                                <div class="app-card">
+                                    <div class="app-title">🖼️ Responsive Screens</div>
+                                    <p class="app-desc">Automatically resizing images, icons, and video frames to fit mobile, tablet, and 4K displays.</p>
+                                </div>
+                                <div class="app-card">
+                                    <div class="app-title">📊 Live Data Charts</div>
+                                    <p class="app-desc">Growing bar-chart heights (Sᵧ) or download progress indicators (Sₓ) dynamically from live values.</p>
+                                </div>
+                                <div class="app-card">
+                                    <div class="app-title">🎮 UI Hover &amp; Camera</div>
+                                    <p class="app-desc">Subtle button magnification on hover and dynamic camera zooms during action sequences in games.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===================================================
+                 SLIDE 08 / 13: 2D REFLECTION — PAGE 1 (CONCEPT & 5 MATRICES)
+                 =================================================== -->
+            <section class="slide" data-title="2D Reflection — Concept">
+                <div class="slide-inner">
+                    <div class="slide-header">
+                        <span class="kicker"><span class="kicker-dot"></span>04 · 2D Reflection · Part 1 of 2</span>
+                        <div class="header-right">
+                            <span class="college-tag">Mirror Image &amp; All 5 Matrix Cases</span>
+                            <span>08 / 13</span>
+                        </div>
+                    </div>
+
+                    <div class="slide-title-row">
                         <h2 class="slide-title reveal">2D Reflection</h2>
-                        <p class="slide-subtitle reveal">Produces a mirror image of an object by rotating it 180° relative to the axis of reflection.</p>
+                        <p class="slide-subtitle reveal">Produces a mirror image of an object relative to a reflection axis (equivalent to a 180° flip across the line).</p>
                     </div>
 
                     <div class="two-col">
-                        <div class="col-stack" style="gap:14px;">
-                            <!-- Auto-revealed All 5 Mirror Matrices from Notes (2x2 form) -->
-                            <div class="card-white reveal d-1" style="padding:16px 22px;">
-                                <div class="card-label label-cobalt" style="margin-bottom:6px;">ALL 5 REFLECTION CASES (2×2 MATRICES)</div>
+                        <div class="col-stack topic-p1-stack">
+                            <div class="card reveal d-1" style="padding:22px 28px;">
+                                <div class="card-label label-cobalt">DEFINITION</div>
+                                <p class="body-text">
+                                    Reflection preserves object size and shape while reversing its orientation across an axis such as <strong>X-axis</strong>, <strong>Y-axis</strong>, <strong>y = x</strong>, <strong>y = −x</strong>, or the <strong>Origin (0, 0)</strong>.
+                                </p>
+                            </div>
+
+                            <div class="card-white reveal d-2" style="padding:22px 28px;">
+                                <div class="card-label label-cobalt" style="margin-bottom:10px;">ALL 5 REFLECTION CASES (2×2 MATRICES)</div>
                                 <table class="styled-table">
                                     <thead>
                                         <tr>
                                             <th>Reflection Axis</th>
                                             <th>Effect</th>
-                                            <th>2×2 Reflection Matrix</th>
+                                            <th>2×2 Matrix</th>
                                         </tr>
                                     </thead>
                                     <tbody>
                                         <tr>
-                                            <td><strong>1. About X-axis (y=0)</strong></td>
+                                            <td><strong>1. About X-axis (y = 0)</strong></td>
                                             <td style="font-family:var(--font-mono);">(x, −y)</td>
-                                            <td style="font-family:var(--font-mono); font-size:15px;">[ 1 &nbsp; 0 ; &nbsp;0 <strong style="color:var(--vermilion);">−1</strong> ]</td>
+                                            <td style="font-family:var(--font-mono);">[ 1 &nbsp; 0 ; &nbsp;0 <strong style="color:var(--vermilion);">−1</strong> ]</td>
                                         </tr>
                                         <tr>
-                                            <td><strong>2. About Y-axis (x=0)</strong></td>
+                                            <td><strong>2. About Y-axis (x = 0)</strong></td>
                                             <td style="font-family:var(--font-mono);">(−x, y)</td>
-                                            <td style="font-family:var(--font-mono); font-size:15px;">[ <strong style="color:var(--vermilion);">−1</strong> &nbsp;0 ; &nbsp;0 &nbsp;1 ]</td>
+                                            <td style="font-family:var(--font-mono);">[ <strong style="color:var(--vermilion);">−1</strong> &nbsp;0 ; &nbsp;0 &nbsp;1 ]</td>
                                         </tr>
                                         <tr>
                                             <td><strong>3. About Line y = x</strong></td>
                                             <td style="font-family:var(--font-mono);">(y, x)</td>
-                                            <td style="font-family:var(--font-mono); font-size:15px;">[ 0 &nbsp;<strong style="color:var(--cobalt);">1</strong> ; &nbsp;<strong style="color:var(--cobalt);">1</strong> &nbsp;0 ]</td>
+                                            <td style="font-family:var(--font-mono);">[ 0 &nbsp;<strong style="color:var(--cobalt);">1</strong> ; &nbsp;<strong style="color:var(--cobalt);">1</strong> &nbsp;0 ]</td>
                                         </tr>
                                         <tr>
                                             <td><strong>4. About Line y = −x</strong></td>
                                             <td style="font-family:var(--font-mono);">(−y, −x)</td>
-                                            <td style="font-family:var(--font-mono); font-size:15px;">[ 0 <strong style="color:var(--vermilion);">−1</strong> ; <strong style="color:var(--vermilion);">−1</strong> &nbsp;0 ]</td>
+                                            <td style="font-family:var(--font-mono);">[ 0 <strong style="color:var(--vermilion);">−1</strong> ; <strong style="color:var(--vermilion);">−1</strong> &nbsp;0 ]</td>
                                         </tr>
                                         <tr>
-                                            <td><strong>5. About Origin</strong></td>
+                                            <td><strong>5. About Origin (0,0)</strong></td>
                                             <td style="font-family:var(--font-mono);">(−x, −y)</td>
-                                            <td style="font-family:var(--font-mono); font-size:15px;">[ <strong style="color:var(--vermilion);">−1</strong> &nbsp;0 ; &nbsp;0 <strong style="color:var(--vermilion);">−1</strong> ]</td>
+                                            <td style="font-family:var(--font-mono);">[ <strong style="color:var(--vermilion);">−1</strong> &nbsp;0 ; &nbsp;0 <strong style="color:var(--vermilion);">−1</strong> ]</td>
                                         </tr>
                                     </tbody>
                                 </table>
                             </div>
-
-                            <!-- Auto-revealed Question -->
-                            <div class="card-ochre reveal d-2">
-                                <div class="card-label label-ochre">SIMPLE QUESTION</div>
-                                <p class="body-text" style="font-size:18px; color:var(--ink-primary); font-weight:600;">
-                                    Q: Find the reflected coordinates of triangle <code style="font-family:var(--font-mono);">A(2, 1), B(5, 1), C(3, 4)</code> about the <strong>X-axis</strong> and about the line <strong>y = x</strong>.
-                                </p>
-                            </div>
-
-                            <!-- Single-click Reveal: Answer + Final SVG Animation -->
-                            <div class="card-emerald ppt-step" data-trigger-viz="vizRef">
-                                <div class="card-label label-emerald">PROPER ANSWER</div>
-                                <div style="font-family:var(--font-mono); font-size:17px; line-height:1.6; color:var(--ink-primary);">
-                                    • <strong>About X-axis (x, −y):</strong> <strong style="color:var(--emerald);">A'(2, −1), B'(5, −1), C'(3, −4)</strong><br>
-                                    • <strong>About y = x (y, x):</strong> <strong style="color:var(--cobalt);">A''(1, 2), B''(1, 5), C''(4, 3)</strong>
-                                </div>
-                            </div>
                         </div>
 
+                        <!-- Concept Mirror Axes Overview -->
                         <div class="viz-card reveal">
                             <div class="viz-header">
-                                <span class="card-label label-cobalt" style="margin:0;">REFLECTION ABOUT X-AXIS (y = 0)</span>
+                                <span class="card-label label-cobalt" style="margin:0;">FIVE STANDARD MIRROR AXES</span>
                                 <div class="viz-legend">
-                                    <span class="legend-item"><span class="swatch" style="background:var(--cobalt);"></span>Original ABC</span>
-                                    <span class="legend-item"><span class="swatch" style="background:var(--vermilion);"></span>Reflected A'B'C'</span>
+                                    <span class="legend-item"><span class="swatch" style="background:var(--cobalt);"></span>Axes</span>
+                                    <span class="legend-item"><span class="swatch" style="background:var(--emerald);"></span>y = ±x Lines</span>
                                 </div>
                             </div>
 
-                            <svg class="viz-svg" id="vizRef" viewBox="0 0 600 440" style="flex:1;">
+                            <svg class="viz-svg" viewBox="0 0 600 440" style="flex:1;">
                                 <defs>
-                                    <pattern id="gRef" width="40" height="40" patternUnits="userSpaceOnUse">
+                                    <pattern id="gRefConcept" width="40" height="40" patternUnits="userSpaceOnUse">
                                         <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#EAE7E0" stroke-width="1"/>
                                     </pattern>
                                 </defs>
                                 <rect x="20" y="15" width="560" height="410" rx="10" fill="#FAFAF8" stroke="#E2DFD7"/>
-                                <rect x="20" y="15" width="560" height="410" rx="10" fill="url(#gRef)"/>
+                                <rect x="20" y="15" width="560" height="410" rx="10" fill="url(#gRefConcept)"/>
 
-                                <!-- Origin at (100, 220), 1 unit = 45px -->
-                                <line x1="45" y1="220" x2="555" y2="220" stroke="#A66E1E" stroke-width="3"/>
-                                <line x1="100" y1="410" x2="100" y2="30" stroke="#111318" stroke-width="2"/>
-                                <text x="415" y="210" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#A66E1E">Mirror Axis (y = 0)</text>
+                                <!-- Main Axes (X-axis y=0, Y-axis x=0) -->
+                                <line x1="45" y1="220" x2="555" y2="220" stroke="#0F4C81" stroke-width="2.5"/>
+                                <line x1="300" y1="410" x2="300" y2="30" stroke="#0F4C81" stroke-width="2.5"/>
+                                <text x="485" y="210" font-family="JetBrains Mono" font-size="13.5" font-weight="700" fill="#0F4C81">X-axis (y=0)</text>
+                                <text x="310" y="48" font-family="JetBrains Mono" font-size="13.5" font-weight="700" fill="#0F4C81">Y-axis (x=0)</text>
 
-                                <!-- A(2,1)->(190,175), B(5,1)->(325,175), C(3,4)->(235,40) -->
-                                <polygon points="190,175 325,175 235,40" fill="rgba(15, 76, 129, 0.14)" stroke="#0F4C81" stroke-width="2.5" stroke-dasharray="6 4"/>
-                                <text x="148" y="170" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#0F4C81">A(2,1)</text>
-                                <text x="332" y="178" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#0F4C81">B(5,1)</text>
-                                <text x="245" y="48" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#0F4C81">C(3,4)</text>
+                                <!-- Diagonal y = x and y = -x -->
+                                <line x1="120" y1="400" x2="480" y2="40" stroke="#1B6B5A" stroke-width="2.5" stroke-dasharray="7 5"/>
+                                <line x1="120" y1="40" x2="480" y2="400" stroke="#C84B31" stroke-width="2.5" stroke-dasharray="7 5"/>
+                                <text x="482" y="54" font-family="JetBrains Mono" font-size="14" font-weight="700" fill="#1B6B5A">y = x</text>
+                                <text x="66" y="54" font-family="JetBrains Mono" font-size="14" font-weight="700" fill="#C84B31">y = −x</text>
 
-                                <!-- Reflected: A'(2,-1)->(190,265), B'(5,-1)->(325,265), C'(3,-4)->(235,400) -->
-                                <g class="svg-anim-reflect-x" style="transform-origin: 250px 220px;">
-                                    <polygon points="190,265 325,265 235,400" fill="rgba(200, 75, 49, 0.14)" stroke="#C84B31" stroke-width="3"/>
-                                    <text x="135" y="280" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#C84B31">A'(2,-1)</text>
-                                    <text x="332" y="278" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#C84B31">B'(5,-1)</text>
-                                    <text x="245" y="405" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#C84B31">C'(3,-4)</text>
-                                </g>
+                                <!-- Origin Circle -->
+                                <circle cx="300" cy="220" r="10" fill="rgba(166,110,30,0.18)" stroke="#A66E1E" stroke-width="2.5"/>
+                                <text x="314" y="242" font-family="JetBrains Mono" font-size="13.5" font-weight="700" fill="#A66E1E">Origin (0,0)</text>
+
+                                <!-- Sample Asymmetric Object in Q1 + Faint Mirrors -->
+                                <polygon points="360,180 430,180 430,115" fill="rgba(15, 76, 129, 0.16)" stroke="#0F4C81" stroke-width="2.5"/>
+                                <text x="366" y="106" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#0F4C81">Object (x, y)</text>
+                                <polygon points="360,260 430,260 430,325" fill="rgba(200, 75, 49, 0.08)" stroke="#C84B31" stroke-width="1.8" stroke-dasharray="5 4"/>
+                                <text x="362" y="346" font-family="JetBrains Mono" font-size="12.5" fill="#C84B31">X-Mirror (x,−y)</text>
+                                <polygon points="240,180 170,180 170,115" fill="rgba(27, 107, 90, 0.08)" stroke="#1B6B5A" stroke-width="1.8" stroke-dasharray="5 4"/>
+                                <text x="122" y="106" font-family="JetBrains Mono" font-size="12.5" fill="#1B6B5A">Y-Mirror (−x,y)</text>
                             </svg>
                         </div>
                     </div>
@@ -2060,145 +2476,336 @@
             </section>
 
             <!-- ===================================================
-                 SLIDE 06: 2D SHEARING (X-SHEAR & Y-SHEAR + Q&A)
+                 SLIDE 09 / 13: 2D REFLECTION — PAGE 2 (Q&A + APPLICATIONS)
                  =================================================== -->
-            <section class="slide" data-title="2D Shearing">
+            <section class="slide" data-title="2D Reflection — Example & Uses">
                 <div class="slide-inner">
                     <div class="slide-header">
-                        <span class="kicker"><span class="kicker-dot"></span>05 · 2D Shearing</span>
+                        <span class="kicker"><span class="kicker-dot"></span>04 · 2D Reflection · Part 2 of 2</span>
                         <div class="header-right">
-                            <span class="college-tag">X-Shear &amp; Y-Shear</span>
-                            <span>06 / 08</span>
+                            <span class="college-tag">Solved Example &amp; Real-Life Applications</span>
+                            <span>09 / 13</span>
                         </div>
                     </div>
 
-                    <div class="slide-title-row" style="margin-bottom:18px;">
-                        <h2 class="slide-title reveal">2D Shearing (X-Axis &amp; Y-Axis)</h2>
-                        <p class="slide-subtitle reveal">Skews the shape of an object parallel to the X-axis (shifts x) or parallel to the Y-axis (shifts y).</p>
+                    <div class="slide-title-row" style="margin-bottom:14px;">
+                        <h2 class="slide-title reveal">2D Reflection — Example &amp; Applications</h2>
+                        <p class="slide-subtitle reveal">Mirroring triangle coordinates across axes and discovering where reflection is used in real applications.</p>
                     </div>
 
-                    <div class="two-col" style="grid-template-columns: 0.96fr 1.04fr;">
-                        <div class="col-stack" style="gap:14px;">
-                            <!-- Auto-revealed X-Shearing -->
-                            <div class="card-cobalt reveal d-1" style="padding:18px 22px;">
+                    <div class="page2-layout">
+                        <div class="page2-top">
+                            <div class="col-stack">
+                                <div class="card-ochre reveal d-1" style="padding:20px 26px;">
+                                    <div class="card-label label-ochre">SIMPLE QUESTION</div>
+                                    <p class="body-text" style="font-size:20px; color:var(--ink-primary); font-weight:600; line-height:1.5;">
+                                        Q: Find the reflected coordinates of triangle <code style="font-family:var(--font-mono);">A(2, 1), B(5, 1), C(3, 4)</code> about the <strong>X-axis</strong> and about the line <strong>y = x</strong>.
+                                    </p>
+                                </div>
+
+                                <div class="card-emerald ppt-step" data-trigger-viz="vizRef" style="padding:20px 26px;">
+                                    <div class="card-label label-emerald">PROPER ANSWER</div>
+                                    <div style="font-family:var(--font-mono); font-size:18.5px; line-height:1.68; color:var(--ink-primary);">
+                                        • <strong>About X-axis (x, −y):</strong> <strong style="color:var(--emerald);">A'(2, −1), B'(5, −1), C'(3, −4)</strong><br>
+                                        • <strong>About y = x (y, x):</strong> <strong style="color:var(--cobalt);">A''(1, 2), B''(1, 5), C''(4, 3)</strong>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="viz-card reveal">
+                                <div class="viz-header">
+                                    <span class="card-label label-cobalt" style="margin:0;">REFLECTION ABOUT X-AXIS (y = 0)</span>
+                                    <div class="viz-legend">
+                                        <span class="legend-item"><span class="swatch" style="background:var(--cobalt);"></span>Original ABC</span>
+                                        <span class="legend-item"><span class="swatch" style="background:var(--vermilion);"></span>Reflected A'B'C'</span>
+                                    </div>
+                                </div>
+
+                                <svg class="viz-svg" id="vizRef" viewBox="0 0 600 440" style="flex:1;">
+                                    <defs>
+                                        <pattern id="gRef" width="40" height="40" patternUnits="userSpaceOnUse">
+                                            <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#EAE7E0" stroke-width="1"/>
+                                        </pattern>
+                                    </defs>
+                                    <rect x="20" y="15" width="560" height="410" rx="10" fill="#FAFAF8" stroke="#E2DFD7"/>
+                                    <rect x="20" y="15" width="560" height="410" rx="10" fill="url(#gRef)"/>
+
+                                    <line x1="45" y1="220" x2="555" y2="220" stroke="#A66E1E" stroke-width="3"/>
+                                    <line x1="100" y1="410" x2="100" y2="30" stroke="#111318" stroke-width="2"/>
+                                    <text x="415" y="210" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#A66E1E">Mirror Axis (y = 0)</text>
+
+                                    <polygon points="190,175 325,175 235,40" fill="rgba(15, 76, 129, 0.14)" stroke="#0F4C81" stroke-width="2.5" stroke-dasharray="6 4"/>
+                                    <text x="148" y="170" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#0F4C81">A(2,1)</text>
+                                    <text x="332" y="178" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#0F4C81">B(5,1)</text>
+                                    <text x="245" y="48" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#0F4C81">C(3,4)</text>
+
+                                    <g class="svg-anim-reflect-x" style="transform-origin: 250px 220px;">
+                                        <polygon points="190,265 325,265 235,400" fill="rgba(200, 75, 49, 0.14)" stroke="#C84B31" stroke-width="3"/>
+                                        <text x="135" y="280" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#C84B31">A'(2,-1)</text>
+                                        <text x="332" y="278" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#C84B31">B'(5,-1)</text>
+                                        <text x="245" y="405" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#C84B31">C'(3,-4)</text>
+                                    </g>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <div class="apps-section reveal d-2">
+                            <div class="apps-header">
+                                <span>REAL-LIFE APPLICATIONS OF 2D REFLECTION</span>
+                                <span style="color:var(--ink-muted);">4 INDUSTRY USE CASES</span>
+                            </div>
+                            <div class="apps-grid">
+                                <div class="app-card">
+                                    <div class="app-title">📸 Selfie &amp; Photo Flip</div>
+                                    <p class="app-desc">Horizontally un-mirroring front camera selfies across the Y-axis so text on shirts reads naturally.</p>
+                                </div>
+                                <div class="app-card">
+                                    <div class="app-title">💧 Water &amp; Mirror Effects</div>
+                                    <p class="app-desc">Rendering lake reflections and shiny floor shaders by flipping sprites inverted about a horizontal X line.</p>
+                                </div>
+                                <div class="app-card">
+                                    <div class="app-title">🎮 Left/Right Sprite Flip</div>
+                                    <p class="app-desc">Reusing one character animation sheet and reflecting x → −x when the hero turns left instead of right.</p>
+                                </div>
+                                <div class="app-card">
+                                    <div class="app-title">📐 CAD Symmetry Tools</div>
+                                    <p class="app-desc">Drafting logos, bridges, and automotive halves once, then mirroring cleanly across axes.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===================================================
+                 SLIDE 10 / 13: 2D SHEARING — PAGE 1 (CONCEPT & MATRICES)
+                 =================================================== -->
+            <section class="slide" data-title="2D Shearing — Concept">
+                <div class="slide-inner">
+                    <div class="slide-header">
+                        <span class="kicker"><span class="kicker-dot"></span>05 · 2D Shearing · Part 1 of 2</span>
+                        <div class="header-right">
+                            <span class="college-tag">X-Shear &amp; Y-Shear Formulas</span>
+                            <span>10 / 13</span>
+                        </div>
+                    </div>
+
+                    <div class="slide-title-row">
+                        <h2 class="slide-title reveal">2D Shearing (X-Axis &amp; Y-Axis)</h2>
+                        <p class="slide-subtitle reveal">Slants or skews an object's shape parallel to the X-axis (shifts x) or parallel to the Y-axis (shifts y).</p>
+                    </div>
+
+                    <div class="two-col">
+                        <div class="col-stack topic-p1-stack">
+                            <div class="card-cobalt reveal d-1">
                                 <div class="card-label label-cobalt">(i) X-SHEARING · PRESERVES y, SHIFTS x</div>
                                 <div class="matrix-equation" style="justify-content:space-between;">
-                                    <div style="font-family:var(--font-mono); font-size:17px; line-height:1.55;">
+                                    <div style="font-family:var(--font-mono); font-size:21px; line-height:1.65;">
                                         <strong>P'(x + shₓ · y, y)</strong><br>
-                                        <span style="font-size:14px; color:var(--ink-secondary);">shₓ = shear factor along X</span>
+                                        <span style="font-size:17px; color:var(--ink-secondary);">shₓ = shear factor along X-axis</span>
                                     </div>
-                                    <div class="matrix m-2x2 m-compact">
+                                    <div class="matrix m-2x2">
                                         <span>1</span><span class="m-vermilion">shₓ</span>
                                         <span>0</span><span>1</span>
                                     </div>
                                 </div>
                             </div>
 
-                            <!-- Auto-revealed Y-Shearing -->
-                            <div class="card reveal d-2" style="padding:18px 22px;">
+                            <div class="card reveal d-2">
                                 <div class="card-label label-cobalt">(ii) Y-SHEARING · PRESERVES x, SHIFTS y</div>
                                 <div class="matrix-equation" style="justify-content:space-between;">
-                                    <div style="font-family:var(--font-mono); font-size:17px; line-height:1.55;">
+                                    <div style="font-family:var(--font-mono); font-size:21px; line-height:1.65;">
                                         <strong>P'(x, y + shᵧ · x)</strong><br>
-                                        <span style="font-size:14px; color:var(--ink-secondary);">shᵧ = shear factor along Y</span>
+                                        <span style="font-size:17px; color:var(--ink-secondary);">shᵧ = shear factor along Y-axis</span>
                                     </div>
-                                    <div class="matrix m-2x2 m-compact">
+                                    <div class="matrix m-2x2">
                                         <span>1</span><span>0</span>
                                         <span class="m-vermilion">shᵧ</span><span>1</span>
                                     </div>
                                 </div>
                             </div>
+                        </div>
 
-                            <!-- Auto-revealed Simple Question -->
-                            <div class="card-ochre reveal d-3" style="padding:18px 22px;">
-                                <div class="card-label label-ochre">SIMPLE QUESTION</div>
-                                <p class="body-text" style="font-size:17px; color:var(--ink-primary); font-weight:600; line-height:1.45;">
-                                    Q: Apply (a) <strong>X-Shear</strong> (<code style="font-family:var(--font-mono);">shₓ = 2</code>) and (b) <strong>Y-Shear</strong> (<code style="font-family:var(--font-mono);">shᵧ = 2</code>) to the unit square <code style="font-family:var(--font-mono);">(0,0), (1,0), (1,1), (0,1)</code>.
-                                </p>
+                        <!-- Side-by-Side Concept Diagrams for X-Shear and Y-Shear -->
+                        <div class="viz-card reveal">
+                            <div class="viz-header">
+                                <span class="card-label label-cobalt" style="margin:0;">CONCEPT: X-SHEAR vs Y-SHEAR</span>
+                                <div class="viz-legend">
+                                    <span class="legend-item"><span class="swatch" style="background:var(--cobalt);"></span>Original</span>
+                                    <span class="legend-item"><span class="swatch" style="background:var(--vermilion);"></span>X-Shear</span>
+                                    <span class="legend-item"><span class="swatch" style="background:var(--emerald);"></span>Y-Shear</span>
+                                </div>
                             </div>
 
-                            <!-- Single-click Reveal: Proper Answer + Final Both SVG Animations -->
-                            <div class="card-emerald ppt-step" data-trigger-viz="vizShear" style="padding:18px 22px;">
-                                <div class="card-label label-emerald">PROPER ANSWER (BOTH AXES)</div>
-                                <div style="font-family:var(--font-mono); font-size:15.5px; line-height:1.55; color:var(--ink-primary);">
-                                    <strong style="color:var(--vermilion);">(a) X-Shear (x' = x + 2y, y' = y):</strong><br>
-                                    (0,0)→<strong>(0,0)</strong>, (1,0)→<strong>(1,0)</strong>, (1,1)→<strong style="color:var(--emerald);">(3,1)</strong>, (0,1)→<strong style="color:var(--emerald);">(2,1)</strong><br>
-                                    <strong style="color:var(--emerald);">(b) Y-Shear (x' = x, y' = y + 2x):</strong><br>
-                                    (0,0)→<strong>(0,0)</strong>, (1,0)→<strong style="color:var(--emerald);">(1,2)</strong>, (1,1)→<strong style="color:var(--emerald);">(1,3)</strong>, (0,1)→<strong>(0,1)</strong>
+                            <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px; flex:1; align-items:stretch;">
+                                <svg class="viz-svg" viewBox="0 0 340 420" style="width:100%; height:100%;">
+                                    <defs>
+                                        <pattern id="gShearXC" width="40" height="40" patternUnits="userSpaceOnUse">
+                                            <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#EAE7E0" stroke-width="1"/>
+                                        </pattern>
+                                    </defs>
+                                    <rect x="8" y="8" width="324" height="404" rx="10" fill="#FAFAF8" stroke="#E2DFD7"/>
+                                    <rect x="8" y="8" width="324" height="404" rx="10" fill="url(#gShearXC)"/>
+                                    <text x="24" y="36" font-family="JetBrains Mono" font-size="14" font-weight="700" fill="#C84B31">(a) X-SHEAR</text>
+
+                                    <line x1="20" y1="290" x2="315" y2="290" stroke="#111318" stroke-width="2"/>
+                                    <line x1="45" y1="360" x2="45" y2="65" stroke="#111318" stroke-width="2"/>
+                                    <polygon points="45,290 145,290 145,190 45,190" fill="rgba(15, 76, 129, 0.10)" stroke="#0F4C81" stroke-width="2.5" stroke-dasharray="6 4"/>
+                                    <polygon points="45,290 145,290 255,190 155,190" fill="rgba(200, 75, 49, 0.16)" stroke="#C84B31" stroke-width="3"/>
+                                    <text x="152" y="176" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#C84B31">+shₓ·y</text>
+                                    <text x="24" y="388" font-family="JetBrains Mono" font-size="12.5" fill="#464A54">Horizontal slant (x shifts)</text>
+                                </svg>
+
+                                <svg class="viz-svg" viewBox="0 0 340 420" style="width:100%; height:100%;">
+                                    <defs>
+                                        <pattern id="gShearYC" width="40" height="40" patternUnits="userSpaceOnUse">
+                                            <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#EAE7E0" stroke-width="1"/>
+                                        </pattern>
+                                    </defs>
+                                    <rect x="8" y="8" width="324" height="404" rx="10" fill="#FAFAF8" stroke="#E2DFD7"/>
+                                    <rect x="8" y="8" width="324" height="404" rx="10" fill="url(#gShearYC)"/>
+                                    <text x="24" y="36" font-family="JetBrains Mono" font-size="14" font-weight="700" fill="#1B6B5A">(b) Y-SHEAR</text>
+
+                                    <line x1="30" y1="335" x2="310" y2="335" stroke="#111318" stroke-width="2"/>
+                                    <line x1="65" y1="370" x2="65" y2="60" stroke="#111318" stroke-width="2"/>
+                                    <polygon points="65,335 165,335 165,235 65,235" fill="rgba(15, 76, 129, 0.10)" stroke="#0F4C81" stroke-width="2.5" stroke-dasharray="6 4"/>
+                                    <polygon points="65,335 165,215 165,115 65,235" fill="rgba(27, 107, 90, 0.16)" stroke="#1B6B5A" stroke-width="3"/>
+                                    <text x="175" y="170" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#1B6B5A">+shᵧ·x</text>
+                                    <text x="24" y="388" font-family="JetBrains Mono" font-size="12.5" fill="#464A54">Vertical slant (y shifts)</text>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===================================================
+                 SLIDE 11 / 13: 2D SHEARING — PAGE 2 (Q&A + APPLICATIONS)
+                 =================================================== -->
+            <section class="slide" data-title="2D Shearing — Example & Uses">
+                <div class="slide-inner">
+                    <div class="slide-header">
+                        <span class="kicker"><span class="kicker-dot"></span>05 · 2D Shearing · Part 2 of 2</span>
+                        <div class="header-right">
+                            <span class="college-tag">Solved Example &amp; Real-Life Applications</span>
+                            <span>11 / 13</span>
+                        </div>
+                    </div>
+
+                    <div class="slide-title-row" style="margin-bottom:14px;">
+                        <h2 class="slide-title reveal">2D Shearing — Example &amp; Applications</h2>
+                        <p class="slide-subtitle reveal">Applying both X-Shear and Y-Shear to the unit square, plus real-world uses of skew transforms.</p>
+                    </div>
+
+                    <div class="page2-layout">
+                        <div class="page2-top">
+                            <div class="col-stack">
+                                <div class="card-ochre reveal d-1" style="padding:18px 24px;">
+                                    <div class="card-label label-ochre">SIMPLE QUESTION</div>
+                                    <p class="body-text" style="font-size:19.5px; color:var(--ink-primary); font-weight:600; line-height:1.48;">
+                                        Q: Apply (a) <strong>X-Shear</strong> (<code style="font-family:var(--font-mono);">shₓ = 2</code>) and (b) <strong>Y-Shear</strong> (<code style="font-family:var(--font-mono);">shᵧ = 2</code>) to the unit square <code style="font-family:var(--font-mono);">(0,0), (1,0), (1,1), (0,1)</code>.
+                                    </p>
+                                </div>
+
+                                <div class="card-emerald ppt-step" data-trigger-viz="vizShear" style="padding:18px 24px;">
+                                    <div class="card-label label-emerald">PROPER ANSWER (BOTH AXES)</div>
+                                    <div style="font-family:var(--font-mono); font-size:17.5px; line-height:1.62; color:var(--ink-primary);">
+                                        <strong style="color:var(--vermilion);">(a) X-Shear (x' = x + 2y, y' = y):</strong><br>
+                                        (0,0)→<strong>(0,0)</strong>, (1,0)→<strong>(1,0)</strong>, (1,1)→<strong style="color:var(--emerald);">(3,1)</strong>, (0,1)→<strong style="color:var(--emerald);">(2,1)</strong><br>
+                                        <strong style="color:var(--emerald);">(b) Y-Shear (x' = x, y' = y + 2x):</strong><br>
+                                        (0,0)→<strong>(0,0)</strong>, (1,0)→<strong style="color:var(--emerald);">(1,2)</strong>, (1,1)→<strong style="color:var(--emerald);">(1,3)</strong>, (0,1)→<strong>(0,1)</strong>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="viz-card reveal">
+                                <div class="viz-header">
+                                    <span class="card-label label-cobalt" style="margin:0;">X-SHEAR &amp; Y-SHEAR ANIMATION</span>
+                                    <div class="viz-legend">
+                                        <span class="legend-item"><span class="swatch" style="background:var(--cobalt);"></span>Square</span>
+                                        <span class="legend-item"><span class="swatch" style="background:var(--vermilion);"></span>X-Shear</span>
+                                        <span class="legend-item"><span class="swatch" style="background:var(--emerald);"></span>Y-Shear</span>
+                                    </div>
+                                </div>
+
+                                <div id="vizShear" style="display:grid; grid-template-columns:1fr 1fr; gap:12px; flex:1; align-items:stretch;">
+                                    <svg class="viz-svg" viewBox="0 0 340 420" style="width:100%; height:100%;">
+                                        <defs>
+                                            <pattern id="gShearX" width="40" height="40" patternUnits="userSpaceOnUse">
+                                                <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#EAE7E0" stroke-width="1"/>
+                                            </pattern>
+                                        </defs>
+                                        <rect x="8" y="8" width="324" height="404" rx="10" fill="#FAFAF8" stroke="#E2DFD7"/>
+                                        <rect x="8" y="8" width="324" height="404" rx="10" fill="url(#gShearX)"/>
+                                        <text x="24" y="34" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#C84B31">(a) X-SHEAR · shₓ = 2</text>
+
+                                        <line x1="18" y1="290" x2="320" y2="290" stroke="#111318" stroke-width="2"/>
+                                        <line x1="40" y1="360" x2="40" y2="65" stroke="#111318" stroke-width="2"/>
+                                        <text x="306" y="308" font-family="JetBrains Mono" font-size="13" font-weight="700">X</text>
+                                        <text x="22" y="75" font-family="JetBrains Mono" font-size="13" font-weight="700">Y</text>
+
+                                        <polygon points="40,290 120,290 120,210 40,210" fill="rgba(15, 76, 129, 0.12)" stroke="#0F4C81" stroke-width="2.5" stroke-dasharray="6 4"/>
+                                        <text x="22" y="312" font-family="JetBrains Mono" font-size="11.5" fill="#0F4C81">(0,0)</text>
+                                        <text x="106" y="312" font-family="JetBrains Mono" font-size="11.5" fill="#0F4C81">(1,0)</text>
+                                        <text x="45" y="198" font-family="JetBrains Mono" font-size="11.5" fill="#0F4C81">(0,1)</text>
+
+                                        <g class="svg-anim-shear-x">
+                                            <polygon points="40,290 120,290 120,210 40,210" fill="rgba(200, 75, 49, 0.18)" stroke="#C84B31" stroke-width="3"/>
+                                        </g>
+                                        <text x="24" y="388" font-family="JetBrains Mono" font-size="12" fill="#464A54">y fixed; top shifts +2x</text>
+                                    </svg>
+
+                                    <svg class="viz-svg" viewBox="0 0 340 420" style="width:100%; height:100%;">
+                                        <defs>
+                                            <pattern id="gShearY" width="40" height="40" patternUnits="userSpaceOnUse">
+                                                <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#EAE7E0" stroke-width="1"/>
+                                            </pattern>
+                                        </defs>
+                                        <rect x="8" y="8" width="324" height="404" rx="10" fill="#FAFAF8" stroke="#E2DFD7"/>
+                                        <rect x="8" y="8" width="324" height="404" rx="10" fill="url(#gShearY)"/>
+                                        <text x="24" y="34" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#1B6B5A">(b) Y-SHEAR · shᵧ = 2</text>
+
+                                        <line x1="35" y1="340" x2="310" y2="340" stroke="#111318" stroke-width="2"/>
+                                        <line x1="70" y1="375" x2="70" y2="60" stroke="#111318" stroke-width="2"/>
+                                        <text x="296" y="358" font-family="JetBrains Mono" font-size="13" font-weight="700">X</text>
+                                        <text x="50" y="70" font-family="JetBrains Mono" font-size="13" font-weight="700">Y</text>
+
+                                        <polygon points="70,340 150,340 150,260 70,260" fill="rgba(15, 76, 129, 0.12)" stroke="#0F4C81" stroke-width="2.5" stroke-dasharray="6 4"/>
+                                        <text x="48" y="362" font-family="JetBrains Mono" font-size="11.5" fill="#0F4C81">(0,0)</text>
+                                        <text x="136" y="362" font-family="JetBrains Mono" font-size="11.5" fill="#0F4C81">(1,0)</text>
+                                        <text x="30" y="264" font-family="JetBrains Mono" font-size="11.5" fill="#0F4C81">(0,1)</text>
+
+                                        <g class="svg-anim-shear-y">
+                                            <polygon points="70,340 150,340 150,260 70,260" fill="rgba(27, 107, 90, 0.18)" stroke="#1B6B5A" stroke-width="3"/>
+                                        </g>
+                                        <text x="24" y="394" font-family="JetBrains Mono" font-size="12" fill="#464A54">x fixed; right shifts +2y</text>
+                                    </svg>
                                 </div>
                             </div>
                         </div>
 
-                        <div class="viz-card reveal">
-                            <div class="viz-header">
-                                <span class="card-label label-cobalt" style="margin:0;">X-SHEAR &amp; Y-SHEAR SIDE-BY-SIDE</span>
-                                <div class="viz-legend">
-                                    <span class="legend-item"><span class="swatch" style="background:var(--cobalt);"></span>Unit Square</span>
-                                    <span class="legend-item"><span class="swatch" style="background:var(--vermilion);"></span>X-Skewed</span>
-                                    <span class="legend-item"><span class="swatch" style="background:var(--emerald);"></span>Y-Skewed</span>
-                                </div>
+                        <div class="apps-section reveal d-2">
+                            <div class="apps-header">
+                                <span>REAL-LIFE APPLICATIONS OF 2D SHEARING</span>
+                                <span style="color:var(--ink-muted);">4 INDUSTRY USE CASES</span>
                             </div>
-
-                            <div id="vizShear" style="display:grid; grid-template-columns:1fr 1fr; gap:14px; flex:1; align-items:stretch;">
-                                <!-- Left Diagram: X-Axis Shearing (shx = 2) -->
-                                <svg class="viz-svg" viewBox="0 0 340 420" style="width:100%; height:100%;">
-                                    <defs>
-                                        <pattern id="gShearX" width="40" height="40" patternUnits="userSpaceOnUse">
-                                            <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#EAE7E0" stroke-width="1"/>
-                                        </pattern>
-                                    </defs>
-                                    <rect x="8" y="8" width="324" height="404" rx="10" fill="#FAFAF8" stroke="#E2DFD7"/>
-                                    <rect x="8" y="8" width="324" height="404" rx="10" fill="url(#gShearX)"/>
-                                    <text x="24" y="34" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#C84B31">(a) X-SHEAR · shₓ = 2</text>
-
-                                    <!-- Origin (40, 290), 1 unit = 80px -->
-                                    <line x1="18" y1="290" x2="320" y2="290" stroke="#111318" stroke-width="2"/>
-                                    <line x1="40" y1="360" x2="40" y2="65" stroke="#111318" stroke-width="2"/>
-                                    <text x="306" y="308" font-family="JetBrains Mono" font-size="13" font-weight="700">X</text>
-                                    <text x="22" y="75" font-family="JetBrains Mono" font-size="13" font-weight="700">Y</text>
-
-                                    <!-- Unit Square: (0,0)(1,0)(1,1)(0,1) -->
-                                    <polygon points="40,290 120,290 120,210 40,210" fill="rgba(15, 76, 129, 0.12)" stroke="#0F4C81" stroke-width="2.5" stroke-dasharray="6 4"/>
-                                    <text x="22" y="312" font-family="JetBrains Mono" font-size="11.5" fill="#0F4C81">(0,0)</text>
-                                    <text x="106" y="312" font-family="JetBrains Mono" font-size="11.5" fill="#0F4C81">(1,0)</text>
-                                    <text x="45" y="198" font-family="JetBrains Mono" font-size="11.5" fill="#0F4C81">(0,1)</text>
-
-                                    <!-- X-Skewed Parallelogram triggered on Step 1 -->
-                                    <g class="svg-anim-shear-x">
-                                        <polygon points="40,290 120,290 120,210 40,210" fill="rgba(200, 75, 49, 0.18)" stroke="#C84B31" stroke-width="3"/>
-                                    </g>
-                                    <text x="24" y="388" font-family="JetBrains Mono" font-size="12" fill="#464A54">y stays fixed; top shifts +2x</text>
-                                </svg>
-
-                                <!-- Right Diagram: Y-Axis Shearing (shy = 2) -->
-                                <svg class="viz-svg" viewBox="0 0 340 420" style="width:100%; height:100%;">
-                                    <defs>
-                                        <pattern id="gShearY" width="40" height="40" patternUnits="userSpaceOnUse">
-                                            <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#EAE7E0" stroke-width="1"/>
-                                        </pattern>
-                                    </defs>
-                                    <rect x="8" y="8" width="324" height="404" rx="10" fill="#FAFAF8" stroke="#E2DFD7"/>
-                                    <rect x="8" y="8" width="324" height="404" rx="10" fill="url(#gShearY)"/>
-                                    <text x="24" y="34" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#1B6B5A">(b) Y-SHEAR · shᵧ = 2</text>
-
-                                    <!-- Origin (70, 340), 1 unit = 80px -->
-                                    <line x1="35" y1="340" x2="310" y2="340" stroke="#111318" stroke-width="2"/>
-                                    <line x1="70" y1="375" x2="70" y2="60" stroke="#111318" stroke-width="2"/>
-                                    <text x="296" y="358" font-family="JetBrains Mono" font-size="13" font-weight="700">X</text>
-                                    <text x="50" y="70" font-family="JetBrains Mono" font-size="13" font-weight="700">Y</text>
-
-                                    <!-- Unit Square: (0,0)(1,0)(1,1)(0,1) -->
-                                    <polygon points="70,340 150,340 150,260 70,260" fill="rgba(15, 76, 129, 0.12)" stroke="#0F4C81" stroke-width="2.5" stroke-dasharray="6 4"/>
-                                    <text x="48" y="362" font-family="JetBrains Mono" font-size="11.5" fill="#0F4C81">(0,0)</text>
-                                    <text x="136" y="362" font-family="JetBrains Mono" font-size="11.5" fill="#0F4C81">(1,0)</text>
-                                    <text x="30" y="264" font-family="JetBrains Mono" font-size="11.5" fill="#0F4C81">(0,1)</text>
-
-                                    <!-- Y-Skewed Parallelogram triggered on Step 1 -->
-                                    <g class="svg-anim-shear-y">
-                                        <polygon points="70,340 150,340 150,260 70,260" fill="rgba(27, 107, 90, 0.18)" stroke="#1B6B5A" stroke-width="3"/>
-                                    </g>
-                                    <text x="24" y="394" font-family="JetBrains Mono" font-size="12" fill="#464A54">x stays fixed; right shifts +2y</text>
-                                </svg>
+                            <div class="apps-grid">
+                                <div class="app-card">
+                                    <div class="app-title">🔤 Italic Typography</div>
+                                    <p class="app-desc">Slanting regular vector fonts along X (shₓ) to produce oblique and italic lettering in editors and browsers.</p>
+                                </div>
+                                <div class="app-card">
+                                    <div class="app-title">📐 Isometric 2.5D UI</div>
+                                    <p class="app-desc">Skewing flat rectangles into isometric game tiles, angled card mockups, and 3D-like shadow casts.</p>
+                                </div>
+                                <div class="app-card">
+                                    <div class="app-title">💨 Motion Lean Effects</div>
+                                    <p class="app-desc">Tilting dashing characters, rain streaks, or racing UI speed badges forward to show high velocity.</p>
+                                </div>
+                                <div class="app-card">
+                                    <div class="app-title">📄 Perspective Deskew</div>
+                                    <p class="app-desc">Correcting slanted scanned documents and angled wall signage in Photoshop, Figma, and OCR tools.</p>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -2214,7 +2821,7 @@
                         <span class="kicker"><span class="kicker-dot"></span>Live Lab · Interactive 2D Demo</span>
                         <div class="header-right">
                             <span class="college-tag">All Reflections, Shears, Rotation, Scaling &amp; Translation</span>
-                            <span>07 / 08</span>
+                            <span>12 / 13</span>
                         </div>
                     </div>
 
@@ -2380,7 +2987,7 @@
                         <span class="kicker"><span class="kicker-dot"></span>End of Presentation · Open Discussion</span>
                         <div class="header-right">
                             <span class="college-tag">Bipradas Pal Chowdhury Institute of Technology</span>
-                            <span>08 / 08</span>
+                            <span>13 / 13</span>
                         </div>
                     </div>
 
@@ -2429,7 +3036,7 @@
 
                         <div class="reveal d-4" style="display:flex; gap:16px; align-items:center;">
                             <button class="preset-btn" onclick="window.deckApp.showSlide(0)">↺ Restart Presentation</button>
-                            <button class="preset-btn active" onclick="window.deckApp.showSlide(6)">⚡ Open Live 2D Demo</button>
+                            <button class="preset-btn active" onclick="window.deckApp.toggleSandbox()">⚡ Open Live 2D Demo</button>
                         </div>
                     </div>
                 </div>
@@ -2446,7 +3053,7 @@
         <div class="ctrl-progress-wrap" aria-hidden="true">
             <div class="ctrl-progress-fill" id="progressFill"></div>
         </div>
-        <span class="ctrl-counter" id="slideCounter">01 / 08</span>
+        <span class="ctrl-counter" id="slideCounter">01 / 13</span>
         <span class="step-pill" id="stepPill">Ready</span>
         <button class="ctrl-btn" id="nextBtn" title="Next animation or slide (Enter / Space / →)">Next ↵</button>
         <button class="ctrl-btn" id="replayBtn" title="Replay slide animations (R)">↻</button>
@@ -2595,7 +3202,8 @@
 
             toggleSandbox() {
                 this.toggleOverview(false);
-                this.showSlide(6, false);
+                const demoIdx = this.slides.findIndex((s) => s.dataset.title === 'Interactive 2D Demo');
+                this.showSlide(demoIdx >= 0 ? demoIdx : this.slides.length - 2, false);
             }
 
             setupNavigation() {
