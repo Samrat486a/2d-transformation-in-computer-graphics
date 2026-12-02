@@ -1,0 +1,10 @@
+# System / OS
+.DS_Store
+
+# Vercel local state
+.vercel
+
+# Non-web local generation scripts & binaries
+assets/
+build_ppt.py
+*.pptx
