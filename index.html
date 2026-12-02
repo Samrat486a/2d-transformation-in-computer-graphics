@@ -1120,12 +1120,12 @@
             border: 1px solid var(--hairline);
             border-top: 4px solid var(--cobalt);
             border-radius: 18px;
-            padding: 28px 32px;
+            padding: 24px 30px;
             box-shadow: 0 10px 26px rgba(17, 19, 24, 0.04);
             display: flex;
             flex-direction: column;
             justify-content: center;
-            gap: 14px;
+            gap: 12px;
         }
 
         .app-card:nth-child(2) { border-top-color: var(--vermilion); }
@@ -1134,17 +1134,18 @@
 
         .app-title {
             font-family: var(--font-display);
-            font-size: 28px;
+            font-size: 40px;
+            line-height: 1.15;
             font-weight: 700;
             color: var(--ink-primary);
             display: flex;
             align-items: center;
-            gap: 12px;
+            gap: 14px;
         }
 
         .app-desc {
-            font-size: 24px;
-            line-height: 1.54;
+            font-size: 38px;
+            line-height: 1.34;
             color: var(--ink-secondary);
         }
 
@@ -2501,79 +2502,89 @@
                                 <rect x="20" y="15" width="560" height="410" rx="10" fill="#FAFAF8" stroke="#E2DFD7"/>
                                 <rect x="20" y="15" width="560" height="410" rx="10" fill="url(#gRefConcept)"/>
 
-                                <!-- Coordinate Axes (origin at 300, 220, 1 unit = 40px) -->
+                                <!-- Coordinate Axes (origin at 300, 220, 1 unit = 34px) -->
                                 <line x1="36" y1="220" x2="564" y2="220" stroke="#111318" stroke-width="2" marker-end="url(#refArrow)" marker-start="url(#refArrow)"/>
                                 <line x1="300" y1="412" x2="300" y2="28" stroke="#111318" stroke-width="2" marker-end="url(#refArrow)" marker-start="url(#refArrow)"/>
                                 <text x="554" y="240" font-family="JetBrains Mono" font-size="13" font-weight="700">X</text>
                                 <text x="312" y="38" font-family="JetBrains Mono" font-size="13" font-weight="700">Y</text>
 
-                                <!-- CASE 1: About X-Axis (y = 0) -->
+                                <!-- CASE 1: About X-Axis (y = 0) | ABC(2,1)(5,1)(4,3) -> A'B'C'(2,-1)(5,-1)(4,-3) -->
                                 <g class="ref-case-layer" data-case="0">
                                     <line x1="42" y1="220" x2="556" y2="220" stroke="#1B6B5A" stroke-width="3"/>
                                     <g id="refHatch0"></g>
                                     <text x="458" y="210" font-family="JetBrains Mono" font-size="13.5" font-weight="700" fill="#1B6B5A">Mirror y = 0</text>
-                                    <line x1="340" y1="188" x2="428" y2="132" stroke="#0F4C81" stroke-width="4" stroke-linecap="round"/>
-                                    <circle cx="340" cy="188" r="5" fill="#0F4C81"/><circle cx="428" cy="132" r="5" fill="#0F4C81"/>
-                                    <text x="342" y="118" font-family="JetBrains Mono" font-size="13.5" font-weight="700" fill="#0F4C81">Original P(x, y)</text>
-                                    <line x1="340" y1="252" x2="428" y2="308" stroke="#C84B31" stroke-width="4" stroke-linecap="round"/>
-                                    <circle cx="340" cy="252" r="5" fill="#C84B31"/><circle cx="428" cy="308" r="5" fill="#C84B31"/>
-                                    <text x="336" y="330" font-family="JetBrains Mono" font-size="13.5" font-weight="700" fill="#C84B31">Reflected P'(x, −y)</text>
+                                    <polygon points="368,186 470,186 436,118" fill="rgba(15, 76, 129, 0.14)" stroke="#0F4C81" stroke-width="2.6" stroke-dasharray="6 4"/>
+                                    <text x="346" y="182" font-family="JetBrains Mono" font-size="12.5" font-weight="700" fill="#0F4C81">A</text>
+                                    <text x="476" y="188" font-family="JetBrains Mono" font-size="12.5" font-weight="700" fill="#0F4C81">B</text>
+                                    <text x="430" y="106" font-family="JetBrains Mono" font-size="12.5" font-weight="700" fill="#0F4C81">C (△ABC)</text>
+                                    <polygon points="368,254 470,254 436,322" fill="rgba(200, 75, 49, 0.18)" stroke="#C84B31" stroke-width="3"/>
+                                    <text x="342" y="268" font-family="JetBrains Mono" font-size="12.5" font-weight="700" fill="#C84B31">A'</text>
+                                    <text x="476" y="268" font-family="JetBrains Mono" font-size="12.5" font-weight="700" fill="#C84B31">B'</text>
+                                    <text x="424" y="344" font-family="JetBrains Mono" font-size="12.5" font-weight="700" fill="#C84B31">C' (△A'B'C')</text>
                                 </g>
 
-                                <!-- CASE 2: About Y-Axis (x = 0) -->
+                                <!-- CASE 2: About Y-Axis (x = 0) | ABC(2,1)(5,1)(4,3) -> A'B'C'(-2,1)(-5,1)(-4,3) -->
                                 <g class="ref-case-layer" data-case="1" style="display:none;">
                                     <line x1="300" y1="406" x2="300" y2="34" stroke="#1B6B5A" stroke-width="3"/>
                                     <g id="refHatch1"></g>
-                                    <text x="210" y="48" font-family="JetBrains Mono" font-size="13.5" font-weight="700" fill="#1B6B5A">Mirror x = 0</text>
-                                    <line x1="340" y1="188" x2="428" y2="132" stroke="#0F4C81" stroke-width="4" stroke-linecap="round"/>
-                                    <circle cx="340" cy="188" r="5" fill="#0F4C81"/><circle cx="428" cy="132" r="5" fill="#0F4C81"/>
-                                    <text x="342" y="118" font-family="JetBrains Mono" font-size="13.5" font-weight="700" fill="#0F4C81">Original (x, y)</text>
-                                    <line x1="260" y1="188" x2="172" y2="132" stroke="#C84B31" stroke-width="4" stroke-linecap="round"/>
-                                    <circle cx="260" cy="188" r="5" fill="#C84B31"/><circle cx="172" cy="132" r="5" fill="#C84B31"/>
-                                    <text x="86" y="118" font-family="JetBrains Mono" font-size="13.5" font-weight="700" fill="#C84B31">Reflected (−x, y)</text>
+                                    <text x="206" y="48" font-family="JetBrains Mono" font-size="13.5" font-weight="700" fill="#1B6B5A">Mirror x = 0</text>
+                                    <polygon points="368,186 470,186 436,118" fill="rgba(15, 76, 129, 0.14)" stroke="#0F4C81" stroke-width="2.6" stroke-dasharray="6 4"/>
+                                    <text x="364" y="204" font-family="JetBrains Mono" font-size="12.5" font-weight="700" fill="#0F4C81">A</text>
+                                    <text x="474" y="190" font-family="JetBrains Mono" font-size="12.5" font-weight="700" fill="#0F4C81">B</text>
+                                    <text x="428" y="106" font-family="JetBrains Mono" font-size="12.5" font-weight="700" fill="#0F4C81">C (△ABC)</text>
+                                    <polygon points="232,186 130,186 164,118" fill="rgba(200, 75, 49, 0.18)" stroke="#C84B31" stroke-width="3"/>
+                                    <text x="228" y="204" font-family="JetBrains Mono" font-size="12.5" font-weight="700" fill="#C84B31">A'</text>
+                                    <text x="108" y="190" font-family="JetBrains Mono" font-size="12.5" font-weight="700" fill="#C84B31">B'</text>
+                                    <text x="112" y="106" font-family="JetBrains Mono" font-size="12.5" font-weight="700" fill="#C84B31">C' (△A'B'C')</text>
                                 </g>
 
-                                <!-- CASE 3: About Line y = x -->
+                                <!-- CASE 3: About Line y = x | ABC(2,1)(5,1)(4,3) -> A'B'C'(1,2)(1,5)(3,4) -->
                                 <g class="ref-case-layer" data-case="2" style="display:none;">
                                     <line x1="120" y1="400" x2="480" y2="40" stroke="#1B6B5A" stroke-width="2.8"/>
                                     <g id="refHatch2"></g>
                                     <text x="486" y="48" font-family="JetBrains Mono" font-size="14" font-weight="700" fill="#1B6B5A">y = x</text>
-                                    <line x1="264" y1="132" x2="336" y2="132" stroke="#0F4C81" stroke-width="4" stroke-linecap="round"/>
-                                    <circle cx="264" cy="132" r="5" fill="#0F4C81"/><circle cx="336" cy="132" r="5" fill="#0F4C81"/>
-                                    <text x="206" y="116" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#0F4C81">Original (+Y)</text>
-                                    <line x1="388" y1="256" x2="388" y2="184" stroke="#C84B31" stroke-width="4" stroke-linecap="round"/>
-                                    <circle cx="388" cy="256" r="5" fill="#C84B31"/><circle cx="388" cy="184" r="5" fill="#C84B31"/>
-                                    <text x="398" y="210" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#C84B31">Reflected (+X)</text>
+                                    <polygon points="368,186 470,186 436,118" fill="rgba(15, 76, 129, 0.14)" stroke="#0F4C81" stroke-width="2.6" stroke-dasharray="6 4"/>
+                                    <text x="372" y="204" font-family="JetBrains Mono" font-size="12.5" font-weight="700" fill="#0F4C81">A(2,1)</text>
+                                    <text x="476" y="190" font-family="JetBrains Mono" font-size="12.5" font-weight="700" fill="#0F4C81">B(5,1)</text>
+                                    <text x="444" y="122" font-family="JetBrains Mono" font-size="12.5" font-weight="700" fill="#0F4C81">C(4,3)</text>
+                                    <polygon points="334,152 334,50 402,84" fill="rgba(200, 75, 49, 0.18)" stroke="#C84B31" stroke-width="3"/>
+                                    <text x="272" y="152" font-family="JetBrains Mono" font-size="12.5" font-weight="700" fill="#C84B31">A'(1,2)</text>
+                                    <text x="272" y="54" font-family="JetBrains Mono" font-size="12.5" font-weight="700" fill="#C84B31">B'(1,5)</text>
+                                    <text x="410" y="84" font-family="JetBrains Mono" font-size="12.5" font-weight="700" fill="#C84B31">C'(3,4)</text>
                                 </g>
 
-                                <!-- CASE 4: Arbitrary Line y = mx + c (example: y = x + 1, c = 1, theta = 45 deg) -->
+                                <!-- CASE 4: Arbitrary Line y = mx + c (y = x + 1) | ABC(1.5,-0.5)(4,-0.5)(3,1.5) -> A'B'C'(-1.5,2.5)(-1.5,5)(0.5,4) -->
                                 <g class="ref-case-layer" data-case="3" style="display:none;">
-                                    <line x1="120" y1="360" x2="440" y2="40" stroke="#1B6B5A" stroke-width="2.8"/>
+                                    <line x1="130" y1="356" x2="443" y2="43" stroke="#1B6B5A" stroke-width="2.8"/>
                                     <g id="refHatch3"></g>
-                                    <text x="446" y="48" font-family="JetBrains Mono" font-size="13.5" font-weight="700" fill="#1B6B5A">y = mx + c</text>
-                                    <circle cx="300" cy="180" r="6" fill="#A66E1E"/>
-                                    <text x="310" y="176" font-family="JetBrains Mono" font-size="12.5" font-weight="700" fill="#A66E1E">(0, c)</text>
-                                    <line x1="360" y1="200" x2="440" y2="160" stroke="#0F4C81" stroke-width="4" stroke-linecap="round"/>
-                                    <circle cx="360" cy="200" r="5" fill="#0F4C81"/><circle cx="440" cy="160" r="5" fill="#0F4C81"/>
-                                    <text x="364" y="196" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#0F4C81">Original P</text>
-                                    <line x1="280" y1="120" x2="320" y2="40" stroke="#C84B31" stroke-width="4" stroke-linecap="round"/>
-                                    <circle cx="280" cy="120" r="5" fill="#C84B31"/><circle cx="320" cy="40" r="5" fill="#C84B31"/>
-                                    <text x="174" y="72" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#C84B31">Reflected P'</text>
+                                    <text x="448" y="50" font-family="JetBrains Mono" font-size="13.5" font-weight="700" fill="#1B6B5A">y = mx + c</text>
+                                    <circle cx="300" cy="186" r="5.5" fill="#A66E1E"/>
+                                    <text x="310" y="182" font-family="JetBrains Mono" font-size="12" font-weight="700" fill="#A66E1E">(0, c)</text>
+                                    <polygon points="351,237 436,237 402,169" fill="rgba(15, 76, 129, 0.14)" stroke="#0F4C81" stroke-width="2.6" stroke-dasharray="6 4"/>
+                                    <text x="340" y="256" font-family="JetBrains Mono" font-size="12.5" font-weight="700" fill="#0F4C81">A</text>
+                                    <text x="442" y="242" font-family="JetBrains Mono" font-size="12.5" font-weight="700" fill="#0F4C81">B</text>
+                                    <text x="410" y="166" font-family="JetBrains Mono" font-size="12.5" font-weight="700" fill="#0F4C81">C (△ABC)</text>
+                                    <polygon points="249,135 249,50 317,84" fill="rgba(200, 75, 49, 0.18)" stroke="#C84B31" stroke-width="3"/>
+                                    <text x="220" y="142" font-family="JetBrains Mono" font-size="12.5" font-weight="700" fill="#C84B31">A'</text>
+                                    <text x="222" y="56" font-family="JetBrains Mono" font-size="12.5" font-weight="700" fill="#C84B31">B'</text>
+                                    <text x="324" y="84" font-family="JetBrains Mono" font-size="12.5" font-weight="700" fill="#C84B31">C' (△A'B'C')</text>
                                     <rect x="34" y="370" width="532" height="42" rx="8" fill="rgba(27,107,90,0.08)" stroke="rgba(27,107,90,0.25)"/>
                                     <text x="48" y="396" font-family="JetBrains Mono" font-size="12.5" font-weight="700" fill="#1B6B5A">c₂=cos2θ, s₂=sin2θ · Steps: T(0,−c) → R(−θ) → Rₓ → R(θ) → T(0,c)</text>
                                 </g>
 
-                                <!-- CASE 5: About Origin (0, 0) -->
+                                <!-- CASE 5: About Origin (0, 0) | ABC(2,1)(5,1)(4,3) -> A'B'C'(-2,-1)(-5,-1)(-4,-3) -->
                                 <g class="ref-case-layer" data-case="4" style="display:none;">
-                                    <circle cx="300" cy="220" r="10" fill="rgba(27,107,90,0.16)" stroke="#1B6B5A" stroke-width="2.8"/>
-                                    <text x="316" y="242" font-family="JetBrains Mono" font-size="13.5" font-weight="700" fill="#1B6B5A">Origin (0, 0)</text>
-                                    <line x1="384" y1="160" x2="216" y2="280" stroke="#9AA0AA" stroke-width="1.8" stroke-dasharray="5 4"/>
-                                    <line x1="340" y1="188" x2="428" y2="132" stroke="#0F4C81" stroke-width="4" stroke-linecap="round"/>
-                                    <circle cx="340" cy="188" r="5" fill="#0F4C81"/><circle cx="428" cy="132" r="5" fill="#0F4C81"/>
-                                    <text x="342" y="118" font-family="JetBrains Mono" font-size="13.5" font-weight="700" fill="#0F4C81">Original (x, y)</text>
-                                    <line x1="260" y1="252" x2="172" y2="308" stroke="#C84B31" stroke-width="4" stroke-linecap="round"/>
-                                    <circle cx="260" cy="252" r="5" fill="#C84B31"/><circle cx="172" cy="308" r="5" fill="#C84B31"/>
-                                    <text x="116" y="334" font-family="JetBrains Mono" font-size="13.5" font-weight="700" fill="#C84B31">Reflected (−x, −y)</text>
+                                    <circle cx="300" cy="220" r="9" fill="rgba(27,107,90,0.16)" stroke="#1B6B5A" stroke-width="2.8"/>
+                                    <text x="314" y="242" font-family="JetBrains Mono" font-size="13" font-weight="700" fill="#1B6B5A">Origin (0, 0)</text>
+                                    <line x1="425" y1="163" x2="175" y2="277" stroke="#9AA0AA" stroke-width="1.8" stroke-dasharray="5 4"/>
+                                    <polygon points="368,186 470,186 436,118" fill="rgba(15, 76, 129, 0.14)" stroke="#0F4C81" stroke-width="2.6" stroke-dasharray="6 4"/>
+                                    <text x="358" y="204" font-family="JetBrains Mono" font-size="12.5" font-weight="700" fill="#0F4C81">A</text>
+                                    <text x="476" y="190" font-family="JetBrains Mono" font-size="12.5" font-weight="700" fill="#0F4C81">B</text>
+                                    <text x="430" y="106" font-family="JetBrains Mono" font-size="12.5" font-weight="700" fill="#0F4C81">C (△ABC)</text>
+                                    <polygon points="232,254 130,254 164,322" fill="rgba(200, 75, 49, 0.18)" stroke="#C84B31" stroke-width="3"/>
+                                    <text x="234" y="250" font-family="JetBrains Mono" font-size="12.5" font-weight="700" fill="#C84B31">A'</text>
+                                    <text x="108" y="254" font-family="JetBrains Mono" font-size="12.5" font-weight="700" fill="#C84B31">B'</text>
+                                    <text x="114" y="344" font-family="JetBrains Mono" font-size="12.5" font-weight="700" fill="#C84B31">C' (△A'B'C')</text>
                                 </g>
                             </svg>
                         </div>
@@ -3687,7 +3698,7 @@
                 this.drawHatches('refHatch0', 42, 220, 556, 220, 1);
                 this.drawHatches('refHatch1', 300, 406, 300, 34, 1);
                 this.drawHatches('refHatch2', 120, 400, 480, 40, 1);
-                this.drawHatches('refHatch3', 120, 360, 440, 40, 1);
+                this.drawHatches('refHatch3', 130, 356, 443, 43, 1);
             }
 
             bindEvents() {
