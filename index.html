@@ -1543,8 +1543,8 @@
 
         .demo-grid {
             display: grid;
-            grid-template-columns: 0.96fr 1.04fr;
-            gap: 34px;
+            grid-template-columns: 1.02fr 0.98fr;
+            gap: 30px;
             flex: 1;
             min-height: 0;
             align-items: stretch;
@@ -1562,6 +1562,41 @@
             gap: 11px 22px;
             font-family: var(--font-mono);
             font-size: 14px;
+        }
+
+        .lab-left-stack {
+            justify-content: space-between;
+            gap: 14px;
+        }
+
+        .lab-left-stack .preset-btn {
+            font-size: 16.5px;
+            padding: 9px 14px;
+            border-radius: 9px;
+        }
+
+        .lab-left-stack .demo-sliders {
+            font-size: 18px;
+            gap: 11px 24px;
+        }
+
+        .lab-left-stack .demo-slider-item {
+            gap: 6px;
+        }
+
+        .lab-left-stack input[type="range"] {
+            height: 7px;
+            cursor: pointer;
+        }
+
+        .lab-left-stack .matrix-name {
+            font-size: 24px;
+        }
+
+        .lab-left-stack .matrix.m-compact {
+            font-size: 24px;
+            gap: 8px 16px;
+            padding: 8px 16px;
         }
 
         .demo-slider-item {
@@ -1953,26 +1988,26 @@
                         </div>
                     </div>
 
-                    <div class="slide-title-row">
+                    <div class="slide-title-row" style="margin-bottom:14px;">
                         <h2 class="slide-title reveal">2D Rotation</h2>
                         <p class="slide-subtitle reveal">Rotating an object around the origin <code style="font-family:var(--font-mono);">O(0, 0)</code> by angle <code style="font-family:var(--font-mono);">θ</code> — Anti-Clockwise (+θ) &amp; Clockwise (−θ).</p>
                     </div>
 
                     <div class="two-col">
-                        <div class="col-stack topic-p1-stack">
-                            <div class="card reveal d-1">
-                                <div class="card-label label-cobalt" style="margin-bottom:12px;">POLAR DERIVATION (x = r cosφ, y = r sinφ)</div>
-                                <div style="display:flex; flex-direction:column; gap:12px;">
+                        <div class="col-stack topic-p1-stack" style="justify-content:flex-start; gap:20px;">
+                            <div class="card reveal d-1" style="padding:20px 28px;">
+                                <div class="card-label label-cobalt" style="margin-bottom:10px;">POLAR DERIVATION (x = r cosφ, y = r sinφ)</div>
+                                <div style="display:flex; flex-direction:column; gap:10px;">
                                     <div>
-                                        <div style="font-family:var(--font-mono); font-size:14.5px; font-weight:700; color:var(--cobalt); margin-bottom:4px;">ANTI-CLOCKWISE (+θ)</div>
-                                        <div style="font-family:var(--font-mono); font-size:27px; line-height:1.42; color:var(--ink-primary);">
+                                        <div style="font-family:var(--font-mono); font-size:18px; font-weight:700; color:var(--cobalt); margin-bottom:4px;">ANTI-CLOCKWISE (+θ)</div>
+                                        <div style="font-family:var(--font-mono); font-size:31px; line-height:1.42; color:var(--ink-primary);">
                                             x' = r·cos(φ + θ) = <strong style="color:var(--cobalt);">x·cosθ − y·sinθ</strong><br>
                                             y' = r·sin(φ + θ) = <strong style="color:var(--cobalt);">x·sinθ + y·cosθ</strong>
                                         </div>
                                     </div>
-                                    <div style="border-top:1px solid var(--hairline); padding-top:12px;">
-                                        <div style="font-family:var(--font-mono); font-size:14.5px; font-weight:700; color:var(--vermilion); margin-bottom:4px;">CLOCKWISE (−θ)</div>
-                                        <div style="font-family:var(--font-mono); font-size:27px; line-height:1.42; color:var(--ink-primary);">
+                                    <div style="border-top:1px solid var(--hairline); padding-top:10px;">
+                                        <div style="font-family:var(--font-mono); font-size:18px; font-weight:700; color:var(--vermilion); margin-bottom:4px;">CLOCKWISE (−θ)</div>
+                                        <div style="font-family:var(--font-mono); font-size:31px; line-height:1.42; color:var(--ink-primary);">
                                             x' = r·cos(φ − θ) = <strong style="color:var(--vermilion);">x·cosθ + y·sinθ</strong><br>
                                             y' = r·sin(φ − θ) = <strong style="color:var(--vermilion);">−x·sinθ + y·cosθ</strong>
                                         </div>
@@ -1980,41 +2015,41 @@
                                 </div>
                             </div>
 
-                            <div class="card-cobalt reveal d-2">
-                                <div class="card-label label-cobalt">MATRIX REPRESENTATIONS (P' = R · P)</div>
-                                <div style="display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:8px;">
-                                    <div style="background:#FFFFFF; border:1px solid rgba(15,76,129,0.22); border-radius:12px; padding:16px 18px;">
-                                        <div style="font-family:var(--font-mono); font-size:14.5px; font-weight:700; color:var(--cobalt); margin-bottom:12px;">ANTI-CLOCKWISE (+θ)</div>
-                                        <div class="matrix-equation" style="gap:9px; justify-content:center;">
-                                            <div class="matrix m-2x1" style="font-size:17px; padding:6px 10px;">
+                            <div class="card-cobalt reveal d-2" style="padding:22px 26px; flex:1; display:flex; flex-direction:column; justify-content:center;">
+                                <div class="card-label label-cobalt" style="margin-bottom:12px;">MATRIX REPRESENTATIONS (P' = R · P)</div>
+                                <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:4px;">
+                                    <div style="background:#FFFFFF; border:1px solid rgba(15,76,129,0.22); border-radius:14px; padding:20px 12px; display:flex; flex-direction:column; justify-content:center;">
+                                        <div style="font-family:var(--font-mono); font-size:18px; font-weight:700; color:var(--cobalt); margin-bottom:16px; text-align:center;">ANTI-CLOCKWISE (+θ)</div>
+                                        <div class="matrix-equation" style="gap:8px; justify-content:center; flex-wrap:nowrap;">
+                                            <div class="matrix m-2x1" style="font-size:27px; padding:8px 11px; gap:10px 10px; min-width:0; grid-template-columns:minmax(28px, auto);">
                                                 <span class="m-vermilion">x'</span>
                                                 <span class="m-vermilion">y'</span>
                                             </div>
-                                            <span class="matrix-op" style="font-size:19px;">=</span>
-                                            <div class="matrix m-2x2" style="font-size:17px; padding:6px 12px; gap:6px 12px;">
+                                            <span class="matrix-op" style="font-size:27px;">=</span>
+                                            <div class="matrix m-2x2" style="font-size:27px; padding:8px 13px; gap:10px 14px; grid-template-columns:repeat(2, minmax(56px, auto));">
                                                 <span class="m-cobalt">cosθ</span><span class="m-vermilion">−sinθ</span>
                                                 <span class="m-cobalt">sinθ</span><span class="m-cobalt">cosθ</span>
                                             </div>
-                                            <div class="matrix m-2x1" style="font-size:17px; padding:6px 10px;">
+                                            <div class="matrix m-2x1" style="font-size:27px; padding:8px 11px; gap:10px 10px; min-width:0; grid-template-columns:minmax(26px, auto);">
                                                 <span>x</span>
                                                 <span>y</span>
                                             </div>
                                         </div>
                                     </div>
 
-                                    <div style="background:#FFFFFF; border:1px solid rgba(200,75,49,0.24); border-radius:12px; padding:16px 18px;">
-                                        <div style="font-family:var(--font-mono); font-size:14.5px; font-weight:700; color:var(--vermilion); margin-bottom:12px;">CLOCKWISE (−θ)</div>
-                                        <div class="matrix-equation" style="gap:9px; justify-content:center;">
-                                            <div class="matrix m-2x1" style="font-size:17px; padding:6px 10px;">
+                                    <div style="background:#FFFFFF; border:1px solid rgba(200,75,49,0.24); border-radius:14px; padding:20px 12px; display:flex; flex-direction:column; justify-content:center;">
+                                        <div style="font-family:var(--font-mono); font-size:18px; font-weight:700; color:var(--vermilion); margin-bottom:16px; text-align:center;">CLOCKWISE (−θ)</div>
+                                        <div class="matrix-equation" style="gap:8px; justify-content:center; flex-wrap:nowrap;">
+                                            <div class="matrix m-2x1" style="font-size:27px; padding:8px 11px; gap:10px 10px; min-width:0; grid-template-columns:minmax(28px, auto);">
                                                 <span class="m-vermilion">x'</span>
                                                 <span class="m-vermilion">y'</span>
                                             </div>
-                                            <span class="matrix-op" style="font-size:19px;">=</span>
-                                            <div class="matrix m-2x2" style="font-size:17px; padding:6px 12px; gap:6px 12px;">
+                                            <span class="matrix-op" style="font-size:27px;">=</span>
+                                            <div class="matrix m-2x2" style="font-size:27px; padding:8px 13px; gap:10px 14px; grid-template-columns:repeat(2, minmax(56px, auto));">
                                                 <span class="m-cobalt">cosθ</span><span class="m-emerald">sinθ</span>
                                                 <span class="m-vermilion">−sinθ</span><span class="m-cobalt">cosθ</span>
                                             </div>
-                                            <div class="matrix m-2x1" style="font-size:17px; padding:6px 10px;">
+                                            <div class="matrix m-2x1" style="font-size:27px; padding:8px 11px; gap:10px 10px; min-width:0; grid-template-columns:minmax(26px, auto);">
                                                 <span>x</span>
                                                 <span>y</span>
                                             </div>
@@ -2993,8 +3028,8 @@
                  SLIDE 07: INTERACTIVE LIVE 2D TRANSFORMATION DEMO
                  =================================================== -->
             <section class="slide" data-title="Interactive 2D Demo">
-                <div class="slide-inner">
-                    <div class="slide-header">
+                <div class="slide-inner" style="padding:44px 84px 38px;">
+                    <div class="slide-header" style="margin-bottom:16px;">
                         <span class="kicker"><span class="kicker-dot"></span>Live Lab · Interactive 2D Demo</span>
                         <div class="header-right">
                             <span class="college-tag">All Reflections, Shears, Rotation, Scaling &amp; Translation</span>
@@ -3002,16 +3037,15 @@
                         </div>
                     </div>
 
-                    <div class="slide-title-row" style="margin-bottom:16px;">
-                        <h2 class="slide-title reveal">Live 2D Transformation Sandbox</h2>
-                        <p class="slide-subtitle reveal">Click any preset — including all 5 Reflections and X/Y Shearing — or drag sliders to inspect the live 2×2 matrix and coordinate shift.</p>
+                    <div class="slide-title-row" style="margin-bottom:14px;">
+                        <h2 class="slide-title reveal" style="margin-bottom:0;">Live 2D Transformation Sandbox</h2>
                     </div>
 
                     <div class="demo-grid">
-                        <div class="col-stack no-advance" style="gap:14px;">
+                        <div class="col-stack no-advance lab-left-stack">
                             <!-- Core Transformation Presets -->
-                            <div class="card reveal d-1" style="padding:16px 20px;">
-                                <div class="card-label label-cobalt">CORE TRANSFORMATIONS &amp; SHEARING</div>
+                            <div class="card reveal d-1" style="padding:18px 22px;">
+                                <div class="card-label label-cobalt" style="margin-bottom:10px;">CORE TRANSFORMATIONS &amp; SHEARING</div>
                                 <div class="demo-preset-group" id="labPresets">
                                     <button class="preset-btn active" data-preset="identity">Reset</button>
                                     <button class="preset-btn" data-preset="translate">Translate (3, 2)</button>
@@ -3022,7 +3056,7 @@
                                     <button class="preset-btn" data-preset="yShear">Y-Shear (0.8)</button>
                                 </div>
 
-                                <div class="card-label label-emerald" style="margin-top:14px; margin-bottom:8px;">ALL 5 REFLECTIONS (MIRROR AXES)</div>
+                                <div class="card-label label-emerald" style="margin-top:16px; margin-bottom:10px;">ALL 5 REFLECTIONS (MIRROR AXES)</div>
                                 <div class="demo-preset-group" id="labReflectionPresets">
                                     <button class="preset-btn ref-btn" data-preset="reflectX">Reflect X-Axis (y = 0)</button>
                                     <button class="preset-btn ref-btn" data-preset="reflectY">Reflect Y-Axis (x = 0)</button>
@@ -3031,14 +3065,14 @@
                                     <button class="preset-btn ref-btn" data-preset="reflectOrigin">Reflect Origin (0,0)</button>
                                 </div>
 
-                                <div id="mxcControls" style="display:none; margin-top:12px; padding:10px 14px; border-radius:10px; background:var(--surface-emerald); border:1px solid rgba(27,107,90,0.28);">
-                                    <div style="display:grid; grid-template-columns:1fr 1fr; gap:14px; font-family:var(--font-mono); font-size:13.5px;">
+                                <div id="mxcControls" style="display:none; margin-top:12px; padding:12px 16px; border-radius:10px; background:var(--surface-emerald); border:1px solid rgba(27,107,90,0.28);">
+                                    <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px; font-family:var(--font-mono); font-size:17px;">
                                         <div>
-                                            <div style="display:flex; justify-content:space-between; font-weight:700; color:var(--emerald);"><span>Slope m</span><span id="valM">1.0</span></div>
+                                            <div style="display:flex; justify-content:space-between; font-weight:700; color:var(--emerald); margin-bottom:4px;"><span>Slope m</span><span id="valM">1.0</span></div>
                                             <input type="range" id="inM" min="-2" max="2" step="0.5" value="1" style="width:100%; accent-color:var(--emerald);">
                                         </div>
                                         <div>
-                                            <div style="display:flex; justify-content:space-between; font-weight:700; color:var(--emerald);"><span>Intercept c</span><span id="valC">1.0</span></div>
+                                            <div style="display:flex; justify-content:space-between; font-weight:700; color:var(--emerald); margin-bottom:4px;"><span>Intercept c</span><span id="valC">1.0</span></div>
                                             <input type="range" id="inC" min="-2" max="2" step="0.5" value="1" style="width:100%; accent-color:var(--emerald);">
                                         </div>
                                     </div>
@@ -3046,8 +3080,8 @@
                             </div>
 
                             <!-- Live Parameter Sliders -->
-                            <div class="card-white reveal d-2" style="padding:16px 20px;">
-                                <div class="card-label label-cobalt">LIVE PARAMETERS</div>
+                            <div class="card-white reveal d-2" style="padding:18px 22px; flex:1; display:flex; flex-direction:column; justify-content:center;">
+                                <div class="card-label label-cobalt" style="margin-bottom:12px;">LIVE PARAMETERS</div>
                                 <div class="demo-sliders">
                                     <div class="demo-slider-item">
                                         <div class="demo-slider-meta"><span>Scale Sₓ</span><span id="valSx">1.0</span></div>
@@ -3081,16 +3115,16 @@
                             </div>
 
                             <!-- Live 2x2 Matrix + Vector Output -->
-                            <div class="card-cobalt reveal d-3" style="padding:14px 20px;">
-                                <div class="card-label label-cobalt" style="margin-bottom:8px;">LIVE 2×2 MATRIX + TRANSLATION VECTOR</div>
-                                <div class="matrix-equation" style="justify-content:center; gap:12px;">
+                            <div class="card-cobalt reveal d-3" style="padding:18px 22px;">
+                                <div class="card-label label-cobalt" style="margin-bottom:10px;">LIVE 2×2 MATRIX + TRANSLATION VECTOR</div>
+                                <div class="matrix-equation" style="justify-content:center; gap:14px;">
                                     <span class="matrix-name">P' =</span>
-                                    <div class="matrix m-2x2 m-compact" id="liveMatrixBox" style="min-width:155px;">
+                                    <div class="matrix m-2x2 m-compact" id="liveMatrixBox" style="min-width:190px;">
                                         <span>1.00</span><span>0.00</span>
                                         <span>0.00</span><span>1.00</span>
                                     </div>
                                     <span class="matrix-name">· P +</span>
-                                    <div class="matrix m-2x1 m-compact" id="liveShiftBox" style="min-width:85px;">
+                                    <div class="matrix m-2x1 m-compact" id="liveShiftBox" style="min-width:105px;">
                                         <span class="m-vermilion">0.00</span>
                                         <span class="m-vermilion">0.00</span>
                                     </div>
