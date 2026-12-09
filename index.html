@@ -123,14 +123,6 @@
             max-height: 100%;
         }
 
-        .deck-controls {
-            position: fixed;
-            left: 50%;
-            bottom: 22px;
-            transform: translateX(-50%);
-            z-index: 1000;
-        }
-
         @media print {
             html,
             body {
@@ -179,7 +171,6 @@
                 visibility: visible !important;
             }
 
-            .deck-controls,
             .edit-hotzone,
             .edit-toggle,
             .save-html-btn,
@@ -993,6 +984,101 @@
             box-shadow: inset 4px 0 0 var(--cobalt);
         }
 
+        /* y = mx + c row: composite rule + vertical 3×3 matrix */
+        .styled-table tr.mxc-row td {
+            padding-top: 14px;
+            padding-bottom: 14px;
+        }
+
+        .mxc-rule {
+            font-family: var(--font-mono);
+            font-size: 18px;
+            line-height: 1.45;
+            white-space: nowrap;
+        }
+
+        .mxc-line {
+            display: block;
+            color: var(--cobalt);
+            font-weight: 700;
+        }
+
+        .mxc-indent {
+            padding-left: 2ch;
+        }
+
+        #refCaseTable td:first-child {
+            white-space: nowrap;
+        }
+
+        .mxc-theta {
+            display: block;
+            margin-top: 4px;
+            font-size: 16px;
+            color: var(--ink-secondary);
+        }
+
+        .vmatrix {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            font-family: var(--font-mono);
+            font-size: 20px;
+            color: var(--ink-primary);
+            white-space: nowrap;
+        }
+
+        .vm-frac {
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+            line-height: 1.25;
+        }
+
+        .vm-num {
+            padding: 0 4px 2px;
+        }
+
+        .vm-den {
+            padding: 2px 4px 0;
+            border-top: 1.5px solid currentColor;
+        }
+
+        .vm-body {
+            position: relative;
+            display: grid;
+            grid-template-columns: repeat(3, auto);
+            column-gap: 14px;
+            row-gap: 5px;
+            padding: 4px 12px;
+            color: var(--cobalt);
+            font-weight: 700;
+        }
+
+        .vm-body::before,
+        .vm-body::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            bottom: 0;
+            width: 7px;
+            border: 2px solid var(--ink-primary);
+        }
+
+        .vm-body::before {
+            left: 0;
+            border-right: none;
+        }
+
+        .vm-body::after {
+            right: 0;
+            border-left: none;
+        }
+
+        .vm-cell {
+            text-align: center;
+        }
+
         /* ===========================================
            3-PAGE PER TOPIC TYPOGRAPHY (24px BODY) & APPLICATIONS GRID
            =========================================== */
@@ -1287,102 +1373,6 @@
         @keyframes driftB {
             0%, 100% { transform: translate(0, 0) rotate(0deg); }
             50% { transform: translate(-14px, 12px) rotate(-8deg); }
-        }
-
-        /* ===========================================
-           OUTSIDE-STAGE CONTROLS (MOUSE-ONLY AUTO-HIDE)
-           Hidden by default & stays hidden on keyboard use.
-           Appears smoothly only when mouse/trackpad moves.
-           =========================================== */
-        .deck-controls {
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            background: rgba(255, 255, 255, 0.94);
-            backdrop-filter: blur(12px);
-            border: 1px solid var(--hairline-strong);
-            border-radius: 999px;
-            padding: 8px 16px;
-            box-shadow: 0 10px 30px rgba(17, 19, 24, 0.12);
-            opacity: 0;
-            transform: translate(-50%, 34px);
-            pointer-events: none;
-            transition: opacity 0.35s var(--ease-out-expo),
-                        transform 0.4s var(--ease-out-expo);
-        }
-
-        .deck-controls.nav-visible {
-            opacity: 1;
-            transform: translate(-50%, 0);
-            pointer-events: auto;
-        }
-
-        .ctrl-btn {
-            appearance: none;
-            border: none;
-            background: transparent;
-            color: var(--ink-primary);
-            font-family: var(--font-mono);
-            font-size: 13px;
-            font-weight: 600;
-            padding: 6px 11px;
-            border-radius: 999px;
-            cursor: pointer;
-            transition: background 0.2s ease, color 0.2s ease;
-        }
-
-        .ctrl-btn:hover {
-            background: var(--surface-tint);
-            color: var(--cobalt);
-        }
-
-        .ctrl-btn.accent-btn {
-            background: var(--surface-tint);
-            color: var(--cobalt);
-        }
-
-        .ctrl-btn:disabled {
-            opacity: 0.35;
-            cursor: not-allowed;
-        }
-
-        .ctrl-progress-wrap {
-            width: 110px;
-            height: 4px;
-            background: var(--hairline);
-            border-radius: 999px;
-            overflow: hidden;
-        }
-
-        .ctrl-progress-fill {
-            height: 100%;
-            width: 11.1%;
-            background: linear-gradient(90deg, var(--cobalt), var(--vermilion));
-            transition: width 0.35s var(--ease-out-expo);
-        }
-
-        .ctrl-counter {
-            font-family: var(--font-mono);
-            font-size: 13px;
-            font-weight: 600;
-            color: var(--ink-secondary);
-            white-space: nowrap;
-        }
-
-        .step-pill {
-            font-family: var(--font-mono);
-            font-size: 12px;
-            font-weight: 700;
-            padding: 4px 10px;
-            border-radius: 999px;
-            background: var(--surface-coral);
-            color: var(--vermilion);
-            white-space: nowrap;
-        }
-
-        .step-pill.done {
-            background: var(--surface-emerald);
-            color: var(--emerald);
         }
 
         /* Inline Editing */
@@ -2506,7 +2496,7 @@
                                         <tr>
                                             <th>Reflection Axis</th>
                                             <th>Rule</th>
-                                            <th>2×2 Matrix Form</th>
+                                            <th>Matrix Form</th>
                                         </tr>
                                     </thead>
                                     <tbody>
@@ -2525,10 +2515,24 @@
                                             <td style="font-family:var(--font-mono);">(y, x)</td>
                                             <td style="font-family:var(--font-mono);">[ 0  <strong style="color:var(--cobalt);">1</strong> ; <strong style="color:var(--cobalt);">1</strong>  0 ]</td>
                                         </tr>
-                                        <tr data-ref-case="3">
+                                        <tr data-ref-case="3" class="mxc-row">
                                             <td><strong>4. Line y = mx + c</strong></td>
-                                            <td style="font-family:var(--font-mono);">θ=tan⁻¹m</td>
-                                            <td style="font-family:var(--font-mono);">[ <strong style="color:var(--cobalt);">c₂ s₂</strong> ; <strong style="color:var(--cobalt);">s₂ −c₂</strong> ]+T</td>
+                                            <td class="mxc-rule">
+                                                <span class="mxc-line">M = T(0, c) × R(θ)</span>
+                                                <span class="mxc-line mxc-indent">× Mₓ × R(−θ)</span>
+                                                <span class="mxc-line mxc-indent">× T(0, −c)</span>
+                                                <span class="mxc-theta">θ = tan⁻¹ m</span>
+                                            </td>
+                                            <td>
+                                                <div class="vmatrix" aria-label="M total equals 1 over 1 plus m squared times the 3 by 3 matrix: row 1: 1 minus m squared, 2m, minus 2mc; row 2: 2m, m squared minus 1, 2c; row 3: 0, 0, 1 plus m squared">
+                                                    <span class="vm-frac"><span class="vm-num">1</span><span class="vm-den">1 + m²</span></span>
+                                                    <div class="vm-body">
+                                                        <span class="vm-cell">1 − m²</span><span class="vm-cell">2m</span><span class="vm-cell">−2mc</span>
+                                                        <span class="vm-cell">2m</span><span class="vm-cell">m² − 1</span><span class="vm-cell">2c</span>
+                                                        <span class="vm-cell">0</span><span class="vm-cell">0</span><span class="vm-cell">1 + m²</span>
+                                                    </div>
+                                                </div>
+                                            </td>
                                         </tr>
                                         <tr data-ref-case="4">
                                             <td><strong>5. Origin (0,0)</strong></td>
@@ -3270,22 +3274,6 @@
     </div>
 
     <!-- ===========================================
-         FLOATING POWERPOINT PRESENTER BAR
-         =========================================== -->
-    <nav class="deck-controls" aria-label="Presentation controls">
-        <button class="ctrl-btn" id="prevBtn" title="Previous step / slide (←)">← Back</button>
-        <div class="ctrl-progress-wrap" aria-hidden="true">
-            <div class="ctrl-progress-fill" id="progressFill"></div>
-        </div>
-        <span class="ctrl-counter" id="slideCounter">01 / 18</span>
-        <span class="step-pill" id="stepPill">Ready</span>
-        <button class="ctrl-btn" id="nextBtn" title="Next animation or slide (Enter / Space / →)">Next ↵</button>
-        <button class="ctrl-btn" id="replayBtn" title="Replay slide animations (R)">↻</button>
-        <button class="ctrl-btn" id="gridBtn" title="Slide Overview (G)">⊞</button>
-        <button class="ctrl-btn accent-btn" id="labBtn" title="Jump to Live 2D Demo (L)">⚡ Demo</button>
-    </nav>
-
-    <!-- ===========================================
          SLIDE OVERVIEW MODAL
          =========================================== -->
     <div class="overview-modal" id="overviewModal" role="dialog" aria-label="Slide Overview">
@@ -3307,15 +3295,6 @@
             constructor() {
                 this.slides = Array.from(document.querySelectorAll('.slide'));
                 this.stage = document.getElementById('deckStage');
-                this.controls = document.querySelector('.deck-controls');
-                this.prevBtn = document.getElementById('prevBtn');
-                this.nextBtn = document.getElementById('nextBtn');
-                this.replayBtn = document.getElementById('replayBtn');
-                this.gridBtn = document.getElementById('gridBtn');
-                this.labBtn = document.getElementById('labBtn');
-                this.counter = document.getElementById('slideCounter');
-                this.stepPill = document.getElementById('stepPill');
-                this.progressFill = document.getElementById('progressFill');
                 this.overviewModal = document.getElementById('overviewModal');
                 this.overviewGrid = document.getElementById('overviewGrid');
                 this.closeOverviewBtn = document.getElementById('closeOverviewBtn');
@@ -3324,12 +3303,9 @@
                 this.currentStep = 0;
                 this.wheelLocked = false;
                 this.touchStartX = 0;
-                this.navHideTimer = null;
-                this.navHovered = false;
 
                 this.setupStageScale();
                 this.buildOverview();
-                this.setupMouseOnlyNavControls();
                 this.setupNavigation();
                 window.addEventListener('hashchange', () => {
                     const idx = this.getSlideIndexFromHash();
@@ -3347,49 +3323,6 @@
                 const num = parseInt(match[1], 10);
                 if (Number.isNaN(num)) return null;
                 return Math.max(0, Math.min(num - 1, this.slides.length - 1));
-            }
-
-            setupMouseOnlyNavControls() {
-                const showNav = () => {
-                    this.controls.classList.add('nav-visible');
-                    clearTimeout(this.navHideTimer);
-                    if (!this.navHovered) {
-                        this.navHideTimer = setTimeout(() => {
-                            if (!this.navHovered) {
-                                this.controls.classList.remove('nav-visible');
-                            }
-                        }, 2400);
-                    }
-                };
-
-                const hideNavNow = () => {
-                    clearTimeout(this.navHideTimer);
-                    this.navHovered = false;
-                    this.controls.classList.remove('nav-visible');
-                };
-
-                // Show navigation bar ONLY on real mouse/trackpad movement
-                window.addEventListener('pointermove', (e) => {
-                    if (e.pointerType && e.pointerType !== 'mouse' && e.pointerType !== 'pen') return;
-                    if (e.movementX === 0 && e.movementY === 0) return;
-                    showNav();
-                }, { passive: true });
-
-                this.controls.addEventListener('mouseenter', () => {
-                    this.navHovered = true;
-                    clearTimeout(this.navHideTimer);
-                    this.controls.classList.add('nav-visible');
-                });
-
-                this.controls.addEventListener('mouseleave', () => {
-                    this.navHovered = false;
-                    showNav();
-                });
-
-                // Keyboard use NEVER shows the bar, and immediately hides it if visible
-                document.addEventListener('keydown', () => {
-                    hideNavNow();
-                }, true);
             }
 
             setupStageScale() {
@@ -3446,12 +3379,7 @@
             }
 
             setupNavigation() {
-                this.prevBtn.addEventListener('click', () => this.stepBack());
-                this.nextBtn.addEventListener('click', () => this.stepForward());
-                this.replayBtn.addEventListener('click', () => this.replayCurrent());
-                this.gridBtn.addEventListener('click', () => this.toggleOverview());
                 this.closeOverviewBtn.addEventListener('click', () => this.toggleOverview(false));
-                this.labBtn.addEventListener('click', () => this.toggleSandbox());
 
                 // Click directly on slide stage (except interactive buttons/sliders/demo controls) to advance PPT animation
                 this.stage.addEventListener('click', (e) => {
@@ -3537,9 +3465,6 @@
 
             syncStepsUI() {
                 const steps = this.getSlideSteps();
-                const totalSteps = steps.length;
-                const slide = this.slides[this.currentSlide];
-
                 steps.forEach((stepEl, i) => {
                     const shown = i < this.currentStep;
                     stepEl.classList.toggle('step-shown', shown);
@@ -3549,23 +3474,6 @@
                         if (vizEl) vizEl.classList.toggle('step-shown', shown);
                     }
                 });
-
-                // Keep SVG animations reset if step is hidden
-                if (totalSteps === 0) {
-                    this.stepPill.textContent = 'Enter → Next Slide';
-                    this.stepPill.classList.add('done');
-                } else if (this.currentStep < totalSteps) {
-                    this.stepPill.textContent = totalSteps === 1
-                        ? 'Enter ↵ → Reveal Answer'
-                        : `Step ${this.currentStep}/${totalSteps} · Enter ↵`;
-                    this.stepPill.classList.remove('done');
-                } else {
-                    this.stepPill.textContent = 'Answer Shown · Enter → Next';
-                    this.stepPill.classList.add('done');
-                }
-
-                this.prevBtn.disabled = (this.currentSlide === 0 && this.currentStep === 0);
-                this.nextBtn.disabled = (this.currentSlide === this.slides.length - 1 && this.currentStep >= totalSteps);
             }
 
             stepForward() {
@@ -3620,9 +3528,6 @@
                 this.currentStep = revealAllSteps ? steps.length : 0;
                 this.syncStepsUI();
 
-                const total = this.slides.length;
-                this.counter.textContent = `${String(this.currentSlide + 1).padStart(2, '0')} / ${String(total).padStart(2, '0')}`;
-                this.progressFill.style.width = `${((this.currentSlide + 1) / total) * 100}%`;
                 if (this.currentSlide > 0 || window.location.hash) {
                     const targetHash = `#slide-${this.currentSlide + 1}`;
                     if (window.location.hash !== targetHash) {
